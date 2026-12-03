@@ -1,0 +1,132 @@
+{
+  "generatedAt": "2026-12-02T22:58:32.597Z",
+  "source": {
+    "datasetId": "prc_hicp_aind",
+    "publisher": "Eurostat",
+    "label": "IPCH - données annuelles (indice moyen et taux de variation) (1996-2025)",
+    "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_aind?geo=BE&freq=A&unit=INX_A_AVG&coicop=CP00&sinceTimePeriod=1995&lang=FR",
+    "sourceUpdatedAt": "2026-02-06T23:00:00+0100"
+  },
+  "indices": [
+    {
+      "year": 1996,
+      "index": 70.48
+    },
+    {
+      "year": 1997,
+      "index": 71.54
+    },
+    {
+      "year": 1998,
+      "index": 72.18
+    },
+    {
+      "year": 1999,
+      "index": 73
+    },
+    {
+      "year": 2000,
+      "index": 74.96
+    },
+    {
+      "year": 2001,
+      "index": 76.78
+    },
+    {
+      "year": 2002,
+      "index": 77.97
+    },
+    {
+      "year": 2003,
+      "index": 79.16
+    },
+    {
+      "year": 2004,
+      "index": 80.63
+    },
+    {
+      "year": 2005,
+      "index": 82.67
+    },
+    {
+      "year": 2006,
+      "index": 84.6
+    },
+    {
+      "year": 2007,
+      "index": 86.13
+    },
+    {
+      "year": 2008,
+      "index": 90
+    },
+    {
+      "year": 2009,
+      "index": 89.99
+    },
+    {
+      "year": 2010,
+      "index": 92.09
+    },
+    {
+      "year": 2011,
+      "index": 95.18
+    },
+    {
+      "year": 2012,
+      "index": 97.68
+    },
+    {
+      "year": 2013,
+      "index": 98.9
+    },
+    {
+      "year": 2014,
+      "index": 99.38
+    },
+    {
+      "year": 2015,
+      "index": 100
+    },
+    {
+      "year": 2016,
+      "index": 101.77
+    },
+    {
+      "year": 2017,
+      "index": 104.03
+    },
+    {
+      "year": 2018,
+      "index": 106.44
+    },
+    {
+      "year": 2019,
+      "index": 107.77
+    },
+    {
+      "year": 2020,
+      "index": 108.23
+    },
+    {
+      "year": 2021,
+      "index": 111.71
+    },
+    {
+      "year": 2022,
+      "index": 123.26
+    },
+    {
+      "year": 2023,
+      "index": 126.07
+    },
+    {
+      "year": 2024,
+      "index": 131.52
+    },
+    {
+      "year": 2025,
+      "index": 135.49
+    }
+  ]
+}

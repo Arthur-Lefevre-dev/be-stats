@@ -1,0 +1,47 @@
+name: Update public finance data
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 6 1 * *"
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  update-data:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Fetch and validate official data
+        run: npm run data:update
+
+      - name: Open or update the data refresh pull request
+        uses: peter-evans/create-pull-request@v7
+        with:
+          commit-message: "chore(data): refresh official data"
+          title: "chore(data): refresh official data"
+          body: |
+            Refreshes the checked-in public datasets from their official endpoints.
+            Review the generated report and source vintages before merging.
+          branch: chore/update-public-finance-data
+          delete-branch: true
+          add-paths: |
+            public/data/national.json
+            public/data/wallonia-local.json
+            public/data/wallonia-map.json
+            public/data/inflation.json
+            public/data/federal-budget.json
+            public/data/data-update-report.json

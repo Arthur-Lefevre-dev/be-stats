@@ -1,0 +1,67 @@
+{
+  "generatedAt": "2026-12-02T21:57:46.542Z",
+  "status": "success",
+  "outputs": [
+    {
+      "path": "public/data/national.json",
+      "records": 2110
+    },
+    {
+      "path": "public/data/wallonia-local.json",
+      "records": 9583
+    },
+    {
+      "path": "public/data/wallonia-map.json",
+      "records": 9583
+    }
+  ],
+  "warnings": [
+    {
+      "source": "IWEPS 811506-0",
+      "code": "OBSERVATION_NOT_AVAILABLE",
+      "message": "WalStat marks these observations as non disponible; they were omitted, not converted to zero.",
+      "count": 8,
+      "examples": [
+        "Flobecq (51019), 2024",
+        "Quiévrain (53068), 2020",
+        "Quiévrain (53068), 2021",
+        "Quiévrain (53068), 2022",
+        "Quiévrain (53068), 2023"
+      ]
+    },
+    {
+      "source": "IWEPS 811500-1",
+      "code": "OBSERVATION_NOT_AVAILABLE",
+      "message": "WalStat marks these observations as non disponible; they were omitted, not converted to zero.",
+      "count": 8,
+      "examples": [
+        "Flobecq (51019), 2024",
+        "Quiévrain (53068), 2020",
+        "Quiévrain (53068), 2021",
+        "Quiévrain (53068), 2022",
+        "Quiévrain (53068), 2023"
+      ]
+    },
+    {
+      "source": "IWEPS 811501-1",
+      "code": "OBSERVATION_NOT_AVAILABLE",
+      "message": "WalStat marks these observations as non disponible; they were omitted, not converted to zero.",
+      "count": 8,
+      "examples": [
+        "Flobecq (51019), 2024",
+        "Quiévrain (53068), 2020",
+        "Quiévrain (53068), 2021",
+        "Quiévrain (53068), 2022",
+        "Quiévrain (53068), 2023"
+      ]
+    },
+    {
+      "source": "Eurostat gov_10a_exp/COFOG",
+      "code": "MISSING_SOURCE_CELLS",
+      "message": "Cells absent from the source response were left absent and were not imputed as zero.",
+      "count": 494,
+      "examples": []
+    }
+  ],
+  "errors": []
+}
