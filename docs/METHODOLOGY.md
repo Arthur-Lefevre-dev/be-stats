@@ -6,7 +6,7 @@ Cette page distingue les périmètres et bases comptables utilisés sur le site.
 
 Les indicateurs nationaux proviennent d'Eurostat et couvrent le secteur consolidé des administrations publiques belge (S13) selon le SEC 2010. Les recettes, dépenses, solde et dette ne sont pas des budgets votés par institution. Les dépenses COFOG forment une hiérarchie : ne pas additionner un total à ses catégories ou sous-catégories. Les statuts provisoires et années réellement disponibles restent attachés aux observations.
 
-Les explications simplifiées du graphique COFOG sont fondées sur la [classification des Nations unies](https://unstats.un.org/unsd/publication/SeriesM/SeriesM_84E.pdf), pages 39–42 pour les services généraux et sur le [manuel Eurostat](https://ec.europa.eu/eurostat/web/products-manuals-and-guidelines/-/ks-gq-19-010) pour les pensions de survie. Elles décrivent le périmètre des catégories, pas la composition détaillée des dépenses belges. Les sous-fonctions sans explication simplifiée sont signalées et renvoient à la classification officielle.
+Les explications simplifiées du graphique COFOG sont fondées sur la [classification des Nations unies](https://unstats.un.org/unsd/publication/SeriesM/SeriesM_84E.pdf), pages 39–74, et sur le [manuel Eurostat](https://ec.europa.eu/eurostat/web/products-manuals-and-guidelines/-/ks-gq-19-010). Elles décrivent le périmètre des catégories, pas la composition détaillée des dépenses belges. Toutes les fonctions et sous-fonctions présentes dans les données disposent d'une explication en français, néerlandais, anglais et allemand.
 
 ## Inflation et contexte gouvernemental
 

@@ -1,9 +1,14 @@
 import { describe, expect, it } from "vitest";
 import {
   createNationalDashboardData,
+  nationalDashboardData,
   type NationalDashboardData,
 } from "./national-dashboard";
 import type { NormalizedDataset, NormalizedObservation } from "./schema";
+import fr from "../../messages/fr.json";
+import nl from "../../messages/nl.json";
+import en from "../../messages/en.json";
+import de from "../../messages/de.json";
 
 const sourceUrl = "https://example.test/eurostat";
 
@@ -121,5 +126,18 @@ describe("national dashboard data", () => {
       en: "Public services",
       de: "Öffentliche Dienste",
     });
+  });
+
+  it("provides an explanation in every language for each published COFOG function and subfunction", () => {
+    const codes = nationalDashboardData.categories
+      .map((category) => category.sourceCode)
+      .filter((code) => /^GF\d{2}(?:\d{2})?$/.test(code));
+    expect(codes.length).toBeGreaterThan(0);
+
+    for (const [locale, messages] of Object.entries({ fr, nl, en, de })) {
+      const descriptions = new Map(Object.entries(messages.cofogDescriptions));
+      const missing = codes.filter((code) => !descriptions.get(code)?.trim());
+      expect(missing, `Missing ${locale} COFOG explanations`).toEqual([]);
+    }
   });
 });

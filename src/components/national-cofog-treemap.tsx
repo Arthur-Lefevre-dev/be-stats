@@ -6,6 +6,8 @@ import { Button } from "@/components/ui/button";
 import type { NationalDashboardSource } from "@/data/national-dashboard";
 import { SourceAttribution } from "./source-attribution";
 
+const classificationSourceUrl = "https://unstats.un.org/unsd/publication/SeriesM/SeriesM_84E.pdf";
+
 export type FunctionDatum = {
   code: string;
   label: string;
@@ -81,6 +83,16 @@ export function NationalCofogTreemap({
         ) : null}
       </p>
 
+      {selectedCategory !== "TOTAL" ? (
+        <div className="cofog-explanation">
+          <strong>{selectedCategoryLabel}</strong>
+          <p>{descriptions.has(selectedCategory) ? descriptions(selectedCategory) : t("cofogExplanationUnavailable")}</p>
+          <a href={classificationSourceUrl} target="_blank" rel="noreferrer">
+            {t("cofogExplanationSource")} ↗
+          </a>
+        </div>
+      ) : null}
+
       {data.length > 0 ? (
         <ol className="cofog-bars">
           {sorted.map((item) => (
@@ -108,7 +120,7 @@ export function NationalCofogTreemap({
                   </summary>
                   <div className="cofog-explanation">
                     <p>{descriptions.has(item.code) ? descriptions(item.code) : t("cofogExplanationUnavailable")}</p>
-                    <a href="https://unstats.un.org/unsd/publication/SeriesM/SeriesM_84E.pdf" target="_blank" rel="noreferrer">
+                    <a href={classificationSourceUrl} target="_blank" rel="noreferrer">
                       {t("cofogExplanationSource")} ↗
                     </a>
                   </div>
@@ -124,6 +136,7 @@ export function NationalCofogTreemap({
       )}
 
       <p className="method-note">{t("cofogDefinition")}</p>
+      <p className="muted-copy">{t("cofogExamplesNote")}</p>
       {isDutch ? (
         <p className="method-note">{t("cofogDutchLabels")}</p>
       ) : null}
