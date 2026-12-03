@@ -148,6 +148,28 @@ describe("Eurostat normalizers", () => {
       ),
     ).toThrow(/Unexpected Eurostat geo code/);
   });
+
+  it("normalizes multiple requested revenue items without accepting other items", () => {
+    const base = makeMainFixture();
+    const fixture = {
+      ...base,
+      size: [1, 1, 1, 2, 1, 3],
+      dimension: {
+        ...base.dimension,
+        na_item: { category: {
+          index: { D2REC: 0, D5REC: 1 },
+          label: { D2REC: "Production", D5REC: "Revenu" },
+        } },
+      },
+      value: { "0": 1.2, "3": -3.4 },
+    };
+    const result = normalizeEurostatMain(fixture, "https://example.test/data", ["D2REC", "D5REC"], "revenue");
+    expect(result.observations.map(({ category, amountEUR }) => [category, amountEUR])).toEqual([
+      ["D2REC", 1_200_000], ["D5REC", -3_400_000],
+    ]);
+    expect(() => normalizeEurostatMain(fixture, "https://example.test/data", ["D2REC"], "revenue"))
+      .toThrow(/Unexpected Eurostat na_item code/);
+  });
 });
 
 describe("WalStat catalog parser", () => {

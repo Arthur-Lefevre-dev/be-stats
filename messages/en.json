@@ -129,6 +129,29 @@
     "coverage": "Initial budgets: 2021–2025. Adjusted budgets: 2021–2024. Other years or versions have not yet been validated; 2019 and 2020 include provisional appropriations.",
     "unavailable": "This budget version is not integrated for the selected year."
   },
+  "revenueBreakdown": {
+    "title": "Revenue by type",
+    "hint": "Select a category to explore available details and understand the figures.",
+    "back": "Back to previous level",
+    "all": "All revenue",
+    "category": "Revenue type",
+    "unavailable": "No details published for this selection and year.",
+    "missing": "Not published",
+    "method": "Revenue of Belgian general government, ESA 2010, in current euros. Revenue is classified by type, not by COFOG function or destination. Some details cover only part of their parent: do not add them to parent categories. Amounts can be negative; bars show absolute values.",
+    "explanation": "ESA/Eurostat code {code}: {label}. See the official metadata for the definition and scope.",
+    "definitionSource": "Eurostat metadata"
+  },
+  "revenueLabelsNl": {},
+  "revenueDescriptions": {
+    "P11_P12_P131": "Revenue linked to market output, output for own final use and payments for non-market output.",
+    "D2REC": "Taxes related to production or imports, including VAT and other taxes on products.",
+    "D39REC": "Other subsidies on production received by general government.",
+    "D4REC": "Income from ownership of assets, including interest and distributed corporate income.",
+    "D5REC": "Current taxes on household and corporate income and wealth, and other current taxes.",
+    "D61REC": "Net social contributions received, including actual contributions from employers and households.",
+    "D7REC": "Other current transfers received, including transfers and insurance claims.",
+    "D9REC": "Capital transfers received, including capital taxes and investment grants."
+  },
   "cofogDescriptions": {
     "GF01": "General government administration, external affairs, basic research and public debt charges.",
     "GF02": "Military and civil defence, foreign military aid and defence-related research.",

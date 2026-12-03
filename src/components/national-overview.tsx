@@ -20,6 +20,7 @@ import inflationJson from "../../public/data/inflation.json";
 import { inflationDataSchema, inflationEquivalent } from "@/data/inflation";
 import { FederalGovernments } from "./federal-governments";
 import { FederalBudget } from "./federal-budget";
+import { NationalRevenueBreakdown } from "./national-revenue-breakdown";
 
 const inflation = inflationDataSchema.parse(inflationJson);
 
@@ -558,6 +559,7 @@ export function NationalOverview({ data }: NationalOverviewProps) {
           />
         )}
       </div>
+      <NationalRevenueBreakdown year={selectedYear} comparisonYear={comparisonYear} />
     </div>
   );
 }

@@ -1,0 +1,5534 @@
+{
+  "generatedAt": "2026-12-03T00:17:05.184Z",
+  "source": {
+    "datasetId": "gov_10a_main:revenue-breakdown",
+    "publisher": "Eurostat",
+    "label": "Principaux agrégats des administrations publiques, y compris recettes et dépenses",
+    "sourceUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_main?geo=BE&freq=A&unit=MIO_EUR&sector=S13&sinceTimePeriod=1995&lang=FR&na_item=P11_P12_P131&na_item=D2REC&na_item=D39REC&na_item=D4REC&na_item=D5REC&na_item=D61REC&na_item=D7REC&na_item=D9REC&na_item=P11&na_item=P12&na_item=P131&na_item=D21REC&na_item=D29REC&na_item=D211REC&na_item=D41REC&na_item=D42_TO_D45REC&na_item=D42REC&na_item=D43REC&na_item=D44REC&na_item=D45REC&na_item=D51REC&na_item=D59REC&na_item=D51A_C1REC&na_item=D51B_C2REC&na_item=D611REC&na_item=D613REC&na_item=D71REC&na_item=D72REC&na_item=D73REC&na_item=D74REC&na_item=D75REC&na_item=D76REC&na_item=D91REC&na_item=D92_D99REC&na_item=D92REC&na_item=D99REC",
+    "retrievedAt": "2026-12-03T00:17:05.184Z",
+    "sourceUpdatedAt": "2026-10-21T11:00:00+0200",
+    "recordCount": 1054
+  },
+  "labels": {
+    "P11_P12_P131": {
+      "fr": "Production marchande, production pour usage final propre et paiements au titre de production non marchande",
+      "en": "Market output, output for own final use and payments for non-market output",
+      "de": "Marktproduktion, Produktion für die Eigenverwendung und Zahlungen für Nichtmarktproduktion"
+    },
+    "D2REC": {
+      "fr": "Impôts sur la production et les importations, recettes",
+      "en": "Taxes on production and imports, revenue",
+      "de": "Produktions- und Importabgaben, Einnahmen"
+    },
+    "D39REC": {
+      "fr": "Autres subventions sur la production, recettes",
+      "en": "Other subsidies on production, revenue",
+      "de": "Sonstige Subventionen, Einnahmen"
+    },
+    "D4REC": {
+      "fr": "Revenus de la propriété, recettes",
+      "en": "Property income, revenue",
+      "de": "Vermögenseinkommen, Einnahmen"
+    },
+    "D5REC": {
+      "fr": "Impôts courants sur le revenu, le patrimoine, etc., recettes",
+      "en": "Current taxes on income, wealth, etc., revenue",
+      "de": "Einkommen- und Vermögensteuern, Einnahmen"
+    },
+    "D61REC": {
+      "fr": "Cotisations sociales nettes, recettes",
+      "en": "Net social contributions, revenue",
+      "de": "Nettosozialbeiträge, Einnahmen"
+    },
+    "D7REC": {
+      "fr": "Autres transferts courants, recettes",
+      "en": "Other current transfers, revenue",
+      "de": "Sonstige laufende Transfers, Einnahmen"
+    },
+    "D9REC": {
+      "fr": "Transferts en capital, recettes",
+      "en": "Capital transfers, revenue",
+      "de": "Vermögenstransfers, Einnahmen"
+    },
+    "P11": {
+      "fr": "Production marchande",
+      "en": "Market output",
+      "de": "Marktproduktion"
+    },
+    "P12": {
+      "fr": "Production pour usage final propre",
+      "en": "Output for own final use",
+      "de": "Produktion für die Eigenverwendung"
+    },
+    "P131": {
+      "fr": "Paiements au titre de la production non marchande",
+      "en": "Payments for non-market output",
+      "de": "Zahlungen für Nichtmarktproduktion"
+    },
+    "D21REC": {
+      "fr": "Impôts sur les produits, recettes",
+      "en": "Taxes on products, revenue",
+      "de": "Gütersteuern, Einnahmen"
+    },
+    "D29REC": {
+      "fr": "Autres impôts sur la production, recettes",
+      "en": "Other taxes on production, revenue",
+      "de": "Sonstige Produktionsabgaben, Einnahmen"
+    },
+    "D211REC": {
+      "fr": "Impôts de type « taxe sur la valeur ajoutée (TVA) », recettes",
+      "en": "Value added type taxes (VAT), revenue",
+      "de": "Empfangene Mehrwertsteuer"
+    },
+    "D41REC": {
+      "fr": "Intérêts, recettes",
+      "en": "Interest, revenue",
+      "de": "Zinsen, Einnahmen"
+    },
+    "D42_TO_D45REC": {
+      "fr": "Autres revenus de la propriété, recettes",
+      "en": "Other property income, revenue",
+      "de": "Sonstige Vermögenseinkommen, Einnahmen"
+    },
+    "D42REC": {
+      "fr": "Revenus distribués des sociétés, recettes",
+      "en": "Distributed income of corporations, revenue",
+      "de": "Ausschüttungen und Entnahmen, Einnahmen"
+    },
+    "D43REC": {
+      "fr": "Bénéfices réinvestis d'investissements directs étrangers, recettes",
+      "en": "Reinvested earnings on foreign direct investment, revenue",
+      "de": "Reinvestierte Gewinne aus Direktinvestitionen, Einnahmen"
+    },
+    "D44REC": {
+      "fr": "Autres revenus d'investissements, recettes",
+      "en": "Other investment income, revenue",
+      "de": "Sonstige Kapitalerträge, Einnahmen"
+    },
+    "D45REC": {
+      "fr": "Loyers, recettes",
+      "en": "Rent, revenue",
+      "de": "Pacht, Einnahmen"
+    },
+    "D51REC": {
+      "fr": "Impôts sur le revenu, recettes",
+      "en": "Taxes on income, revenue",
+      "de": "Einkommensteuern, Einnahmen"
+    },
+    "D59REC": {
+      "fr": "Autres impôts courants, recettes",
+      "en": "Other current taxes, revenue",
+      "de": "Sonstige direkte Steuern und Abgaben, Einnahmen"
+    },
+    "D51A_C1REC": {
+      "fr": "Impôts sur le revenu des personnes physiques ou des ménages, y compris les gains de détention, recettes",
+      "en": "Taxes on individual or household income including holding gains, revenue",
+      "de": "Steuern auf das Einkommen von natürlichen Personen oder privaten Haushalten einschließlich Steuern auf Umbewertungsgewinne, Einnahmen"
+    },
+    "D51B_C2REC": {
+      "fr": "Impôts sur le revenu ou les bénéfices des sociétés, y compris les gains de détention, recettes",
+      "en": "Taxes on the income or profits of corporations including holding gains, revenue",
+      "de": "Steuern auf das Einkommen oder die Gewinne von Kapitalgesellschaften einschließlich Steuern auf Umbewertungsgewinne, Einnahmen"
+    },
+    "D611REC": {
+      "fr": "Cotisations sociales effectives à la charge des employeurs, recettes",
+      "en": "Employers' actual social contributions, revenue",
+      "de": "Tatsächliche Sozialbeiträge der Arbeitgeber, Einnahmen"
+    },
+    "D613REC": {
+      "fr": "Cotisations sociales effectives à la charge des ménages, recettes",
+      "en": "Households' actual social contributions, revenue",
+      "de": "Tatsächliche Sozialbeiträge der privaten Haushalte, Einnahmen"
+    },
+    "D71REC": {
+      "fr": "Primes nettes d'assurance-dommages, recettes",
+      "en": "Net non-life insurance premiums, revenue",
+      "de": "Nettoprämien für Nichtlebensversicherungen, Einnahmen"
+    },
+    "D72REC": {
+      "fr": "Indemnités d'assurance-dommages, recettes",
+      "en": "Non-life insurance claims, revenue",
+      "de": "Nichtlebensversicherungsleistungen, Einnahmen"
+    },
+    "D73REC": {
+      "fr": "Transferts courants entre administrations publiques, recettes",
+      "en": "Current transfers within general government, revenue",
+      "de": "Laufende Transfers innerhalb des Staates, Einnahmen"
+    },
+    "D74REC": {
+      "fr": "Coopération internationale courante, recettes",
+      "en": "Current international cooperation, revenue",
+      "de": "Laufende Transfers im Rahmen internationaler Zusammenarbeit, Einnahmen"
+    },
+    "D75REC": {
+      "fr": "Transferts courants divers, recettes",
+      "en": "Miscellaneous current transfers, revenue",
+      "de": "Übrige laufende Transfers, Einnahmen"
+    },
+    "D76REC": {
+      "fr": "Ressources propres de l'UE fondées sur la TVA et le RNB, recettes",
+      "en": "VAT- and GNI-based EU own resources, revenue",
+      "de": "MwSt.- und BNE-basierte EU-Eigenmittel, Einnahmen"
+    },
+    "D91REC": {
+      "fr": "Impôts en capital, recettes",
+      "en": "Capital taxes, revenue",
+      "de": "Vermögenswirksame Steuern, Einnahmen"
+    },
+    "D92_D99REC": {
+      "fr": "Aides à l'investissement et autres transferts en capital, recettes",
+      "en": "Investment grants and other capital transfers, revenue",
+      "de": "Investitionszuschüsse und sonstige Vermögenstransfers, Einnahmen"
+    },
+    "D92REC": {
+      "fr": "Aides à l'investissement, recettes",
+      "en": "Investment grants, revenue",
+      "de": "Investitionszuschüsse, Einnahmen"
+    },
+    "D99REC": {
+      "fr": "Autres transferts en capital, recettes",
+      "en": "Other capital transfers, revenue",
+      "de": "Sonstige Vermögenstransfers, Einnahmen"
+    }
+  },
+  "observations": [
+    {
+      "category": "P11_P12_P131",
+      "year": 1995,
+      "amountEUR": 3919100000
+    },
+    {
+      "category": "P11_P12_P131",
+      "year": 1996,
+      "amountEUR": 4064600000
+    },
+    {
+      "category": "P11_P12_P131",
+      "year": 1997,
+      "amountEUR": 4133399999.9999995
+    },
+    {
+      "category": "P11_P12_P131",
+      "year": 1998,
+      "amountEUR": 4402300000
+    },
+    {
+      "category": "P11_P12_P131",
+      "year": 1999,
+      "amountEUR": 4671300000
+    },
+    {
+      "category": "P11_P12_P131",
+      "year": 2000,
+      "amountEUR": 4835400000
+    },
+    {
+      "category": "P11_P12_P131",
+      "year": 2001,
+      "amountEUR": 5282400000
+    },
+    {
+      "category": "P11_P12_P131",
+      "year": 2002,
+      "amountEUR": 5973800000
+    },
+    {
+      "category": "P11_P12_P131",
+      "year": 2003,
+      "amountEUR": 6306400000
+    },
+    {
+      "category": "P11_P12_P131",
+      "year": 2004,
+      "amountEUR": 6569300000
+    },
+    {
+      "category": "P11_P12_P131",
+      "year": 2005,
+      "amountEUR": 7094900000
+    },
+    {
+      "category": "P11_P12_P131",
+      "year": 2006,
+      "amountEUR": 7405000000
+    },
+    {
+      "category": "P11_P12_P131",
+      "year": 2007,
+      "amountEUR": 7616400000
+    },
+    {
+      "category": "P11_P12_P131",
+      "year": 2008,
+      "amountEUR": 8091600000
+    },
+    {
+      "category": "P11_P12_P131",
+      "year": 2009,
+      "amountEUR": 8420700000.000001,
+      "statusCode": "b"
+    },
+    {
+      "category": "P11_P12_P131",
+      "year": 2010,
+      "amountEUR": 8897700000
+    },
+    {
+      "category": "P11_P12_P131",
+      "year": 2011,
+      "amountEUR": 9466100000
+    },
+    {
+      "category": "P11_P12_P131",
+      "year": 2012,
+      "amountEUR": 10044200000
+    },
+    {
+      "category": "P11_P12_P131",
+      "year": 2013,
+      "amountEUR": 10419300000
+    },
+    {
+      "category": "P11_P12_P131",
+      "year": 2014,
+      "amountEUR": 11956600000
+    },
+    {
+      "category": "P11_P12_P131",
+      "year": 2015,
+      "amountEUR": 12032900000
+    },
+    {
+      "category": "P11_P12_P131",
+      "year": 2016,
+      "amountEUR": 13526500000
+    },
+    {
+      "category": "P11_P12_P131",
+      "year": 2017,
+      "amountEUR": 14151400000
+    },
+    {
+      "category": "P11_P12_P131",
+      "year": 2018,
+      "amountEUR": 14641900000
+    },
+    {
+      "category": "P11_P12_P131",
+      "year": 2019,
+      "amountEUR": 14925900000
+    },
+    {
+      "category": "P11_P12_P131",
+      "year": 2020,
+      "amountEUR": 14379800000
+    },
+    {
+      "category": "P11_P12_P131",
+      "year": 2021,
+      "amountEUR": 15293500000
+    },
+    {
+      "category": "P11_P12_P131",
+      "year": 2022,
+      "amountEUR": 17305700000
+    },
+    {
+      "category": "P11_P12_P131",
+      "year": 2023,
+      "amountEUR": 18548100000
+    },
+    {
+      "category": "P11_P12_P131",
+      "year": 2024,
+      "amountEUR": 19705600000
+    },
+    {
+      "category": "P11_P12_P131",
+      "year": 2025,
+      "amountEUR": 20441800000,
+      "statusCode": "p"
+    },
+    {
+      "category": "P131",
+      "year": 1995,
+      "amountEUR": 2039400000
+    },
+    {
+      "category": "P131",
+      "year": 1996,
+      "amountEUR": 2104699999.9999998
+    },
+    {
+      "category": "P131",
+      "year": 1997,
+      "amountEUR": 2165600000
+    },
+    {
+      "category": "P131",
+      "year": 1998,
+      "amountEUR": 2288400000
+    },
+    {
+      "category": "P131",
+      "year": 1999,
+      "amountEUR": 2393300000
+    },
+    {
+      "category": "P131",
+      "year": 2000,
+      "amountEUR": 2528200000
+    },
+    {
+      "category": "P131",
+      "year": 2001,
+      "amountEUR": 2897000000
+    },
+    {
+      "category": "P131",
+      "year": 2002,
+      "amountEUR": 3184200000
+    },
+    {
+      "category": "P131",
+      "year": 2003,
+      "amountEUR": 3409300000
+    },
+    {
+      "category": "P131",
+      "year": 2004,
+      "amountEUR": 3559600000
+    },
+    {
+      "category": "P131",
+      "year": 2005,
+      "amountEUR": 3945300000
+    },
+    {
+      "category": "P131",
+      "year": 2006,
+      "amountEUR": 4162899999.9999995
+    },
+    {
+      "category": "P131",
+      "year": 2007,
+      "amountEUR": 4251200000
+    },
+    {
+      "category": "P131",
+      "year": 2008,
+      "amountEUR": 4568900000
+    },
+    {
+      "category": "P131",
+      "year": 2009,
+      "amountEUR": 4404300000,
+      "statusCode": "b"
+    },
+    {
+      "category": "P131",
+      "year": 2010,
+      "amountEUR": 4674200000
+    },
+    {
+      "category": "P131",
+      "year": 2011,
+      "amountEUR": 5028000000
+    },
+    {
+      "category": "P131",
+      "year": 2012,
+      "amountEUR": 5228200000
+    },
+    {
+      "category": "P131",
+      "year": 2013,
+      "amountEUR": 5483900000
+    },
+    {
+      "category": "P131",
+      "year": 2014,
+      "amountEUR": 6611000000
+    },
+    {
+      "category": "P131",
+      "year": 2015,
+      "amountEUR": 6603800000
+    },
+    {
+      "category": "P131",
+      "year": 2016,
+      "amountEUR": 7232700000
+    },
+    {
+      "category": "P131",
+      "year": 2017,
+      "amountEUR": 7619600000
+    },
+    {
+      "category": "P131",
+      "year": 2018,
+      "amountEUR": 8030000000
+    },
+    {
+      "category": "P131",
+      "year": 2019,
+      "amountEUR": 8241500000
+    },
+    {
+      "category": "P131",
+      "year": 2020,
+      "amountEUR": 7558000000
+    },
+    {
+      "category": "P131",
+      "year": 2021,
+      "amountEUR": 7966500000
+    },
+    {
+      "category": "P131",
+      "year": 2022,
+      "amountEUR": 9302400000
+    },
+    {
+      "category": "P131",
+      "year": 2023,
+      "amountEUR": 9984300000
+    },
+    {
+      "category": "P131",
+      "year": 2024,
+      "amountEUR": 10581600000
+    },
+    {
+      "category": "P131",
+      "year": 2025,
+      "amountEUR": 11061200000,
+      "statusCode": "p"
+    },
+    {
+      "category": "P11",
+      "year": 1995,
+      "amountEUR": 1039599999.9999999
+    },
+    {
+      "category": "P11",
+      "year": 1996,
+      "amountEUR": 1072200000
+    },
+    {
+      "category": "P11",
+      "year": 1997,
+      "amountEUR": 1039900000.0000001
+    },
+    {
+      "category": "P11",
+      "year": 1998,
+      "amountEUR": 1128400000
+    },
+    {
+      "category": "P11",
+      "year": 1999,
+      "amountEUR": 1178800000
+    },
+    {
+      "category": "P11",
+      "year": 2000,
+      "amountEUR": 1204700000
+    },
+    {
+      "category": "P11",
+      "year": 2001,
+      "amountEUR": 1238800000
+    },
+    {
+      "category": "P11",
+      "year": 2002,
+      "amountEUR": 1536200000
+    },
+    {
+      "category": "P11",
+      "year": 2003,
+      "amountEUR": 1568100000
+    },
+    {
+      "category": "P11",
+      "year": 2004,
+      "amountEUR": 1608100000
+    },
+    {
+      "category": "P11",
+      "year": 2005,
+      "amountEUR": 1683100000
+    },
+    {
+      "category": "P11",
+      "year": 2006,
+      "amountEUR": 1741800000
+    },
+    {
+      "category": "P11",
+      "year": 2007,
+      "amountEUR": 1762800000
+    },
+    {
+      "category": "P11",
+      "year": 2008,
+      "amountEUR": 1747500000
+    },
+    {
+      "category": "P11",
+      "year": 2009,
+      "amountEUR": 2022600000,
+      "statusCode": "b"
+    },
+    {
+      "category": "P11",
+      "year": 2010,
+      "amountEUR": 2130199999.9999998
+    },
+    {
+      "category": "P11",
+      "year": 2011,
+      "amountEUR": 2246300000
+    },
+    {
+      "category": "P11",
+      "year": 2012,
+      "amountEUR": 2353100000
+    },
+    {
+      "category": "P11",
+      "year": 2013,
+      "amountEUR": 2443500000
+    },
+    {
+      "category": "P11",
+      "year": 2014,
+      "amountEUR": 2470900000
+    },
+    {
+      "category": "P11",
+      "year": 2015,
+      "amountEUR": 2561800000
+    },
+    {
+      "category": "P11",
+      "year": 2016,
+      "amountEUR": 3076200000
+    },
+    {
+      "category": "P11",
+      "year": 2017,
+      "amountEUR": 3189200000
+    },
+    {
+      "category": "P11",
+      "year": 2018,
+      "amountEUR": 3190400000
+    },
+    {
+      "category": "P11",
+      "year": 2019,
+      "amountEUR": 3223800000
+    },
+    {
+      "category": "P11",
+      "year": 2020,
+      "amountEUR": 3145400000
+    },
+    {
+      "category": "P11",
+      "year": 2021,
+      "amountEUR": 3432900000
+    },
+    {
+      "category": "P11",
+      "year": 2022,
+      "amountEUR": 3710700000
+    },
+    {
+      "category": "P11",
+      "year": 2023,
+      "amountEUR": 3856700000
+    },
+    {
+      "category": "P11",
+      "year": 2024,
+      "amountEUR": 4141700000
+    },
+    {
+      "category": "P11",
+      "year": 2025,
+      "amountEUR": 4192100000.0000005,
+      "statusCode": "p"
+    },
+    {
+      "category": "P12",
+      "year": 1995,
+      "amountEUR": 840100000
+    },
+    {
+      "category": "P12",
+      "year": 1996,
+      "amountEUR": 887700000
+    },
+    {
+      "category": "P12",
+      "year": 1997,
+      "amountEUR": 927900000
+    },
+    {
+      "category": "P12",
+      "year": 1998,
+      "amountEUR": 985400000
+    },
+    {
+      "category": "P12",
+      "year": 1999,
+      "amountEUR": 1099200000
+    },
+    {
+      "category": "P12",
+      "year": 2000,
+      "amountEUR": 1102500000
+    },
+    {
+      "category": "P12",
+      "year": 2001,
+      "amountEUR": 1146600000
+    },
+    {
+      "category": "P12",
+      "year": 2002,
+      "amountEUR": 1253400000
+    },
+    {
+      "category": "P12",
+      "year": 2003,
+      "amountEUR": 1329000000
+    },
+    {
+      "category": "P12",
+      "year": 2004,
+      "amountEUR": 1401600000
+    },
+    {
+      "category": "P12",
+      "year": 2005,
+      "amountEUR": 1466500000
+    },
+    {
+      "category": "P12",
+      "year": 2006,
+      "amountEUR": 1500300000
+    },
+    {
+      "category": "P12",
+      "year": 2007,
+      "amountEUR": 1602400000
+    },
+    {
+      "category": "P12",
+      "year": 2008,
+      "amountEUR": 1775200000
+    },
+    {
+      "category": "P12",
+      "year": 2009,
+      "amountEUR": 1993800000,
+      "statusCode": "b"
+    },
+    {
+      "category": "P12",
+      "year": 2010,
+      "amountEUR": 2093300000.0000002
+    },
+    {
+      "category": "P12",
+      "year": 2011,
+      "amountEUR": 2191800000
+    },
+    {
+      "category": "P12",
+      "year": 2012,
+      "amountEUR": 2462900000
+    },
+    {
+      "category": "P12",
+      "year": 2013,
+      "amountEUR": 2491900000
+    },
+    {
+      "category": "P12",
+      "year": 2014,
+      "amountEUR": 2874700000
+    },
+    {
+      "category": "P12",
+      "year": 2015,
+      "amountEUR": 2867300000
+    },
+    {
+      "category": "P12",
+      "year": 2016,
+      "amountEUR": 3217600000
+    },
+    {
+      "category": "P12",
+      "year": 2017,
+      "amountEUR": 3342600000
+    },
+    {
+      "category": "P12",
+      "year": 2018,
+      "amountEUR": 3421500000
+    },
+    {
+      "category": "P12",
+      "year": 2019,
+      "amountEUR": 3460600000
+    },
+    {
+      "category": "P12",
+      "year": 2020,
+      "amountEUR": 3676400000
+    },
+    {
+      "category": "P12",
+      "year": 2021,
+      "amountEUR": 3894100000
+    },
+    {
+      "category": "P12",
+      "year": 2022,
+      "amountEUR": 4292600000.0000005
+    },
+    {
+      "category": "P12",
+      "year": 2023,
+      "amountEUR": 4707100000
+    },
+    {
+      "category": "P12",
+      "year": 2024,
+      "amountEUR": 4982300000
+    },
+    {
+      "category": "P12",
+      "year": 2025,
+      "amountEUR": 5188500000,
+      "statusCode": "p"
+    },
+    {
+      "category": "D2REC",
+      "year": 1995,
+      "amountEUR": 27098000000
+    },
+    {
+      "category": "D2REC",
+      "year": 1996,
+      "amountEUR": 28185700000
+    },
+    {
+      "category": "D2REC",
+      "year": 1997,
+      "amountEUR": 28861500000
+    },
+    {
+      "category": "D2REC",
+      "year": 1998,
+      "amountEUR": 29926700000
+    },
+    {
+      "category": "D2REC",
+      "year": 1999,
+      "amountEUR": 32155500000
+    },
+    {
+      "category": "D2REC",
+      "year": 2000,
+      "amountEUR": 33536100000
+    },
+    {
+      "category": "D2REC",
+      "year": 2001,
+      "amountEUR": 33646300000.000004
+    },
+    {
+      "category": "D2REC",
+      "year": 2002,
+      "amountEUR": 34795200000
+    },
+    {
+      "category": "D2REC",
+      "year": 2003,
+      "amountEUR": 36187900000
+    },
+    {
+      "category": "D2REC",
+      "year": 2004,
+      "amountEUR": 38464000000
+    },
+    {
+      "category": "D2REC",
+      "year": 2005,
+      "amountEUR": 40376100000
+    },
+    {
+      "category": "D2REC",
+      "year": 2006,
+      "amountEUR": 42374700000
+    },
+    {
+      "category": "D2REC",
+      "year": 2007,
+      "amountEUR": 44379100000
+    },
+    {
+      "category": "D2REC",
+      "year": 2008,
+      "amountEUR": 45406900000
+    },
+    {
+      "category": "D2REC",
+      "year": 2009,
+      "amountEUR": 44931200000,
+      "statusCode": "b"
+    },
+    {
+      "category": "D2REC",
+      "year": 2010,
+      "amountEUR": 47814800000
+    },
+    {
+      "category": "D2REC",
+      "year": 2011,
+      "amountEUR": 49852200000
+    },
+    {
+      "category": "D2REC",
+      "year": 2012,
+      "amountEUR": 52624900000
+    },
+    {
+      "category": "D2REC",
+      "year": 2013,
+      "amountEUR": 53468000000
+    },
+    {
+      "category": "D2REC",
+      "year": 2014,
+      "amountEUR": 54200200000
+    },
+    {
+      "category": "D2REC",
+      "year": 2015,
+      "amountEUR": 55113100000
+    },
+    {
+      "category": "D2REC",
+      "year": 2016,
+      "amountEUR": 57789000000
+    },
+    {
+      "category": "D2REC",
+      "year": 2017,
+      "amountEUR": 59555200000
+    },
+    {
+      "category": "D2REC",
+      "year": 2018,
+      "amountEUR": 61619100000
+    },
+    {
+      "category": "D2REC",
+      "year": 2019,
+      "amountEUR": 63654000000
+    },
+    {
+      "category": "D2REC",
+      "year": 2020,
+      "amountEUR": 59326900000
+    },
+    {
+      "category": "D2REC",
+      "year": 2021,
+      "amountEUR": 66883200000
+    },
+    {
+      "category": "D2REC",
+      "year": 2022,
+      "amountEUR": 69262800000
+    },
+    {
+      "category": "D2REC",
+      "year": 2023,
+      "amountEUR": 72825500000
+    },
+    {
+      "category": "D2REC",
+      "year": 2024,
+      "amountEUR": 73248500000
+    },
+    {
+      "category": "D2REC",
+      "year": 2025,
+      "amountEUR": 75597200000,
+      "statusCode": "p"
+    },
+    {
+      "category": "D21REC",
+      "year": 1995,
+      "amountEUR": 22985800000
+    },
+    {
+      "category": "D21REC",
+      "year": 1996,
+      "amountEUR": 23885900000
+    },
+    {
+      "category": "D21REC",
+      "year": 1997,
+      "amountEUR": 24301100000
+    },
+    {
+      "category": "D21REC",
+      "year": 1998,
+      "amountEUR": 25297300000
+    },
+    {
+      "category": "D21REC",
+      "year": 1999,
+      "amountEUR": 27269400000
+    },
+    {
+      "category": "D21REC",
+      "year": 2000,
+      "amountEUR": 28669400000
+    },
+    {
+      "category": "D21REC",
+      "year": 2001,
+      "amountEUR": 28606000000
+    },
+    {
+      "category": "D21REC",
+      "year": 2002,
+      "amountEUR": 29706900000
+    },
+    {
+      "category": "D21REC",
+      "year": 2003,
+      "amountEUR": 30742900000
+    },
+    {
+      "category": "D21REC",
+      "year": 2004,
+      "amountEUR": 32878500000
+    },
+    {
+      "category": "D21REC",
+      "year": 2005,
+      "amountEUR": 34821500000
+    },
+    {
+      "category": "D21REC",
+      "year": 2006,
+      "amountEUR": 36505100000
+    },
+    {
+      "category": "D21REC",
+      "year": 2007,
+      "amountEUR": 38423700000
+    },
+    {
+      "category": "D21REC",
+      "year": 2008,
+      "amountEUR": 38951200000
+    },
+    {
+      "category": "D21REC",
+      "year": 2009,
+      "amountEUR": 37973100000,
+      "statusCode": "b"
+    },
+    {
+      "category": "D21REC",
+      "year": 2010,
+      "amountEUR": 40436600000
+    },
+    {
+      "category": "D21REC",
+      "year": 2011,
+      "amountEUR": 41927200000
+    },
+    {
+      "category": "D21REC",
+      "year": 2012,
+      "amountEUR": 43292200000
+    },
+    {
+      "category": "D21REC",
+      "year": 2013,
+      "amountEUR": 44240400000
+    },
+    {
+      "category": "D21REC",
+      "year": 2014,
+      "amountEUR": 44755600000
+    },
+    {
+      "category": "D21REC",
+      "year": 2015,
+      "amountEUR": 45738600000
+    },
+    {
+      "category": "D21REC",
+      "year": 2016,
+      "amountEUR": 48130200000
+    },
+    {
+      "category": "D21REC",
+      "year": 2017,
+      "amountEUR": 49979600000
+    },
+    {
+      "category": "D21REC",
+      "year": 2018,
+      "amountEUR": 51932200000
+    },
+    {
+      "category": "D21REC",
+      "year": 2019,
+      "amountEUR": 53237600000
+    },
+    {
+      "category": "D21REC",
+      "year": 2020,
+      "amountEUR": 49159100000
+    },
+    {
+      "category": "D21REC",
+      "year": 2021,
+      "amountEUR": 56526700000
+    },
+    {
+      "category": "D21REC",
+      "year": 2022,
+      "amountEUR": 57628100000
+    },
+    {
+      "category": "D21REC",
+      "year": 2023,
+      "amountEUR": 58528500000
+    },
+    {
+      "category": "D21REC",
+      "year": 2024,
+      "amountEUR": 60410000000
+    },
+    {
+      "category": "D21REC",
+      "year": 2025,
+      "amountEUR": 62261300000,
+      "statusCode": "p"
+    },
+    {
+      "category": "D211REC",
+      "year": 1995,
+      "amountEUR": 14538800000
+    },
+    {
+      "category": "D211REC",
+      "year": 1996,
+      "amountEUR": 14863700000
+    },
+    {
+      "category": "D211REC",
+      "year": 1997,
+      "amountEUR": 15024100000
+    },
+    {
+      "category": "D211REC",
+      "year": 1998,
+      "amountEUR": 15528900000
+    },
+    {
+      "category": "D211REC",
+      "year": 1999,
+      "amountEUR": 17039000000
+    },
+    {
+      "category": "D211REC",
+      "year": 2000,
+      "amountEUR": 18131700000
+    },
+    {
+      "category": "D211REC",
+      "year": 2001,
+      "amountEUR": 18107900000
+    },
+    {
+      "category": "D211REC",
+      "year": 2002,
+      "amountEUR": 18793600000
+    },
+    {
+      "category": "D211REC",
+      "year": 2003,
+      "amountEUR": 19265800000
+    },
+    {
+      "category": "D211REC",
+      "year": 2004,
+      "amountEUR": 20404300000
+    },
+    {
+      "category": "D211REC",
+      "year": 2005,
+      "amountEUR": 21533300000
+    },
+    {
+      "category": "D211REC",
+      "year": 2006,
+      "amountEUR": 22849800000
+    },
+    {
+      "category": "D211REC",
+      "year": 2007,
+      "amountEUR": 24140100000
+    },
+    {
+      "category": "D211REC",
+      "year": 2008,
+      "amountEUR": 24746100000
+    },
+    {
+      "category": "D211REC",
+      "year": 2009,
+      "amountEUR": 24390700000,
+      "statusCode": "b"
+    },
+    {
+      "category": "D211REC",
+      "year": 2010,
+      "amountEUR": 25628400000
+    },
+    {
+      "category": "D211REC",
+      "year": 2011,
+      "amountEUR": 26504400000
+    },
+    {
+      "category": "D211REC",
+      "year": 2012,
+      "amountEUR": 27420200000
+    },
+    {
+      "category": "D211REC",
+      "year": 2013,
+      "amountEUR": 27738100000
+    },
+    {
+      "category": "D211REC",
+      "year": 2014,
+      "amountEUR": 27804300000
+    },
+    {
+      "category": "D211REC",
+      "year": 2015,
+      "amountEUR": 27951500000
+    },
+    {
+      "category": "D211REC",
+      "year": 2016,
+      "amountEUR": 29179200000
+    },
+    {
+      "category": "D211REC",
+      "year": 2017,
+      "amountEUR": 30254700000
+    },
+    {
+      "category": "D211REC",
+      "year": 2018,
+      "amountEUR": 31545100000
+    },
+    {
+      "category": "D211REC",
+      "year": 2019,
+      "amountEUR": 32181300000
+    },
+    {
+      "category": "D211REC",
+      "year": 2020,
+      "amountEUR": 29537800000
+    },
+    {
+      "category": "D211REC",
+      "year": 2021,
+      "amountEUR": 34713100000
+    },
+    {
+      "category": "D211REC",
+      "year": 2022,
+      "amountEUR": 36744000000
+    },
+    {
+      "category": "D211REC",
+      "year": 2023,
+      "amountEUR": 37173300000
+    },
+    {
+      "category": "D211REC",
+      "year": 2024,
+      "amountEUR": 37832300000
+    },
+    {
+      "category": "D211REC",
+      "year": 2025,
+      "amountEUR": 39796600000,
+      "statusCode": "p"
+    },
+    {
+      "category": "D29REC",
+      "year": 1995,
+      "amountEUR": 4112200000
+    },
+    {
+      "category": "D29REC",
+      "year": 1996,
+      "amountEUR": 4299800000
+    },
+    {
+      "category": "D29REC",
+      "year": 1997,
+      "amountEUR": 4560300000
+    },
+    {
+      "category": "D29REC",
+      "year": 1998,
+      "amountEUR": 4629400000
+    },
+    {
+      "category": "D29REC",
+      "year": 1999,
+      "amountEUR": 4886100000
+    },
+    {
+      "category": "D29REC",
+      "year": 2000,
+      "amountEUR": 4866700000
+    },
+    {
+      "category": "D29REC",
+      "year": 2001,
+      "amountEUR": 5040300000
+    },
+    {
+      "category": "D29REC",
+      "year": 2002,
+      "amountEUR": 5088300000
+    },
+    {
+      "category": "D29REC",
+      "year": 2003,
+      "amountEUR": 5445000000
+    },
+    {
+      "category": "D29REC",
+      "year": 2004,
+      "amountEUR": 5585500000
+    },
+    {
+      "category": "D29REC",
+      "year": 2005,
+      "amountEUR": 5554600000
+    },
+    {
+      "category": "D29REC",
+      "year": 2006,
+      "amountEUR": 5869600000
+    },
+    {
+      "category": "D29REC",
+      "year": 2007,
+      "amountEUR": 5955400000
+    },
+    {
+      "category": "D29REC",
+      "year": 2008,
+      "amountEUR": 6455700000
+    },
+    {
+      "category": "D29REC",
+      "year": 2009,
+      "amountEUR": 6958100000,
+      "statusCode": "b"
+    },
+    {
+      "category": "D29REC",
+      "year": 2010,
+      "amountEUR": 7378200000
+    },
+    {
+      "category": "D29REC",
+      "year": 2011,
+      "amountEUR": 7925000000
+    },
+    {
+      "category": "D29REC",
+      "year": 2012,
+      "amountEUR": 9332700000
+    },
+    {
+      "category": "D29REC",
+      "year": 2013,
+      "amountEUR": 9227600000
+    },
+    {
+      "category": "D29REC",
+      "year": 2014,
+      "amountEUR": 9444600000
+    },
+    {
+      "category": "D29REC",
+      "year": 2015,
+      "amountEUR": 9374500000
+    },
+    {
+      "category": "D29REC",
+      "year": 2016,
+      "amountEUR": 9658800000
+    },
+    {
+      "category": "D29REC",
+      "year": 2017,
+      "amountEUR": 9575600000
+    },
+    {
+      "category": "D29REC",
+      "year": 2018,
+      "amountEUR": 9686900000
+    },
+    {
+      "category": "D29REC",
+      "year": 2019,
+      "amountEUR": 10416400000
+    },
+    {
+      "category": "D29REC",
+      "year": 2020,
+      "amountEUR": 10167800000
+    },
+    {
+      "category": "D29REC",
+      "year": 2021,
+      "amountEUR": 10356500000
+    },
+    {
+      "category": "D29REC",
+      "year": 2022,
+      "amountEUR": 11634700000
+    },
+    {
+      "category": "D29REC",
+      "year": 2023,
+      "amountEUR": 14297000000
+    },
+    {
+      "category": "D29REC",
+      "year": 2024,
+      "amountEUR": 12838500000
+    },
+    {
+      "category": "D29REC",
+      "year": 2025,
+      "amountEUR": 13335900000,
+      "statusCode": "p"
+    },
+    {
+      "category": "D39REC",
+      "year": 1995,
+      "amountEUR": 167800000
+    },
+    {
+      "category": "D39REC",
+      "year": 1996,
+      "amountEUR": 193100000
+    },
+    {
+      "category": "D39REC",
+      "year": 1997,
+      "amountEUR": 189900000
+    },
+    {
+      "category": "D39REC",
+      "year": 1998,
+      "amountEUR": 213200000
+    },
+    {
+      "category": "D39REC",
+      "year": 1999,
+      "amountEUR": 271300000
+    },
+    {
+      "category": "D39REC",
+      "year": 2000,
+      "amountEUR": 297900000
+    },
+    {
+      "category": "D39REC",
+      "year": 2001,
+      "amountEUR": 309700000
+    },
+    {
+      "category": "D39REC",
+      "year": 2002,
+      "amountEUR": 332300000
+    },
+    {
+      "category": "D39REC",
+      "year": 2003,
+      "amountEUR": 355900000
+    },
+    {
+      "category": "D39REC",
+      "year": 2004,
+      "amountEUR": 400200000
+    },
+    {
+      "category": "D39REC",
+      "year": 2005,
+      "amountEUR": 509200000
+    },
+    {
+      "category": "D39REC",
+      "year": 2006,
+      "amountEUR": 519500000
+    },
+    {
+      "category": "D39REC",
+      "year": 2007,
+      "amountEUR": 581900000
+    },
+    {
+      "category": "D39REC",
+      "year": 2008,
+      "amountEUR": 622100000
+    },
+    {
+      "category": "D39REC",
+      "year": 2009,
+      "amountEUR": 707100000,
+      "statusCode": "b"
+    },
+    {
+      "category": "D39REC",
+      "year": 2010,
+      "amountEUR": 768100000
+    },
+    {
+      "category": "D39REC",
+      "year": 2011,
+      "amountEUR": 836100000
+    },
+    {
+      "category": "D39REC",
+      "year": 2012,
+      "amountEUR": 894700000
+    },
+    {
+      "category": "D39REC",
+      "year": 2013,
+      "amountEUR": 914400000
+    },
+    {
+      "category": "D39REC",
+      "year": 2014,
+      "amountEUR": 909800000
+    },
+    {
+      "category": "D39REC",
+      "year": 2015,
+      "amountEUR": 826900000
+    },
+    {
+      "category": "D39REC",
+      "year": 2016,
+      "amountEUR": 804700000
+    },
+    {
+      "category": "D39REC",
+      "year": 2017,
+      "amountEUR": 826400000
+    },
+    {
+      "category": "D39REC",
+      "year": 2018,
+      "amountEUR": 827200000
+    },
+    {
+      "category": "D39REC",
+      "year": 2019,
+      "amountEUR": 866800000
+    },
+    {
+      "category": "D39REC",
+      "year": 2020,
+      "amountEUR": 925700000
+    },
+    {
+      "category": "D39REC",
+      "year": 2021,
+      "amountEUR": 917000000
+    },
+    {
+      "category": "D39REC",
+      "year": 2022,
+      "amountEUR": 740900000
+    },
+    {
+      "category": "D39REC",
+      "year": 2023,
+      "amountEUR": 732800000
+    },
+    {
+      "category": "D39REC",
+      "year": 2024,
+      "amountEUR": 720400000
+    },
+    {
+      "category": "D39REC",
+      "year": 2025,
+      "amountEUR": 680400000,
+      "statusCode": "p"
+    },
+    {
+      "category": "D4REC",
+      "year": 1995,
+      "amountEUR": 2729800000
+    },
+    {
+      "category": "D4REC",
+      "year": 1996,
+      "amountEUR": 2941500000
+    },
+    {
+      "category": "D4REC",
+      "year": 1997,
+      "amountEUR": 2652900000
+    },
+    {
+      "category": "D4REC",
+      "year": 1998,
+      "amountEUR": 2618700000
+    },
+    {
+      "category": "D4REC",
+      "year": 1999,
+      "amountEUR": 2381900000
+    },
+    {
+      "category": "D4REC",
+      "year": 2000,
+      "amountEUR": 2896500000
+    },
+    {
+      "category": "D4REC",
+      "year": 2001,
+      "amountEUR": 3466500000
+    },
+    {
+      "category": "D4REC",
+      "year": 2002,
+      "amountEUR": 3081100000
+    },
+    {
+      "category": "D4REC",
+      "year": 2003,
+      "amountEUR": 2936700000
+    },
+    {
+      "category": "D4REC",
+      "year": 2004,
+      "amountEUR": 2311400000
+    },
+    {
+      "category": "D4REC",
+      "year": 2005,
+      "amountEUR": 2608600000
+    },
+    {
+      "category": "D4REC",
+      "year": 2006,
+      "amountEUR": 2894200000
+    },
+    {
+      "category": "D4REC",
+      "year": 2007,
+      "amountEUR": 3207100000
+    },
+    {
+      "category": "D4REC",
+      "year": 2008,
+      "amountEUR": 3782600000
+    },
+    {
+      "category": "D4REC",
+      "year": 2009,
+      "amountEUR": 3274900000,
+      "statusCode": "b"
+    },
+    {
+      "category": "D4REC",
+      "year": 2010,
+      "amountEUR": 3804900000
+    },
+    {
+      "category": "D4REC",
+      "year": 2011,
+      "amountEUR": 4676600000
+    },
+    {
+      "category": "D4REC",
+      "year": 2012,
+      "amountEUR": 4515500000
+    },
+    {
+      "category": "D4REC",
+      "year": 2013,
+      "amountEUR": 4895200000
+    },
+    {
+      "category": "D4REC",
+      "year": 2014,
+      "amountEUR": 3870400000
+    },
+    {
+      "category": "D4REC",
+      "year": 2015,
+      "amountEUR": 3497700000
+    },
+    {
+      "category": "D4REC",
+      "year": 2016,
+      "amountEUR": 3734100000
+    },
+    {
+      "category": "D4REC",
+      "year": 2017,
+      "amountEUR": 3959800000
+    },
+    {
+      "category": "D4REC",
+      "year": 2018,
+      "amountEUR": 4176899999.9999995
+    },
+    {
+      "category": "D4REC",
+      "year": 2019,
+      "amountEUR": 3887700000
+    },
+    {
+      "category": "D4REC",
+      "year": 2020,
+      "amountEUR": 3080300000
+    },
+    {
+      "category": "D4REC",
+      "year": 2021,
+      "amountEUR": 3512000000
+    },
+    {
+      "category": "D4REC",
+      "year": 2022,
+      "amountEUR": 3984800000
+    },
+    {
+      "category": "D4REC",
+      "year": 2023,
+      "amountEUR": 5416200000
+    },
+    {
+      "category": "D4REC",
+      "year": 2024,
+      "amountEUR": 6053100000
+    },
+    {
+      "category": "D4REC",
+      "year": 2025,
+      "amountEUR": 5844300000,
+      "statusCode": "p"
+    },
+    {
+      "category": "D41REC",
+      "year": 1995,
+      "amountEUR": 1423300000
+    },
+    {
+      "category": "D41REC",
+      "year": 1996,
+      "amountEUR": 1295000000
+    },
+    {
+      "category": "D41REC",
+      "year": 1997,
+      "amountEUR": 1128300000
+    },
+    {
+      "category": "D41REC",
+      "year": 1998,
+      "amountEUR": 1097200000
+    },
+    {
+      "category": "D41REC",
+      "year": 1999,
+      "amountEUR": 1105600000
+    },
+    {
+      "category": "D41REC",
+      "year": 2000,
+      "amountEUR": 1169900000
+    },
+    {
+      "category": "D41REC",
+      "year": 2001,
+      "amountEUR": 1494200000
+    },
+    {
+      "category": "D41REC",
+      "year": 2002,
+      "amountEUR": 1298100000
+    },
+    {
+      "category": "D41REC",
+      "year": 2003,
+      "amountEUR": 1311100000
+    },
+    {
+      "category": "D41REC",
+      "year": 2004,
+      "amountEUR": 1140300000
+    },
+    {
+      "category": "D41REC",
+      "year": 2005,
+      "amountEUR": 1131800000
+    },
+    {
+      "category": "D41REC",
+      "year": 2006,
+      "amountEUR": 1258800000
+    },
+    {
+      "category": "D41REC",
+      "year": 2007,
+      "amountEUR": 1477300000
+    },
+    {
+      "category": "D41REC",
+      "year": 2008,
+      "amountEUR": 1770000000
+    },
+    {
+      "category": "D41REC",
+      "year": 2009,
+      "amountEUR": 1554700000,
+      "statusCode": "b"
+    },
+    {
+      "category": "D41REC",
+      "year": 2010,
+      "amountEUR": 1324300000
+    },
+    {
+      "category": "D41REC",
+      "year": 2011,
+      "amountEUR": 1486500000
+    },
+    {
+      "category": "D41REC",
+      "year": 2012,
+      "amountEUR": 1275400000
+    },
+    {
+      "category": "D41REC",
+      "year": 2013,
+      "amountEUR": 1323600000
+    },
+    {
+      "category": "D41REC",
+      "year": 2014,
+      "amountEUR": 1342400000
+    },
+    {
+      "category": "D41REC",
+      "year": 2015,
+      "amountEUR": 1293200000
+    },
+    {
+      "category": "D41REC",
+      "year": 2016,
+      "amountEUR": 1312100000
+    },
+    {
+      "category": "D41REC",
+      "year": 2017,
+      "amountEUR": 1305000000
+    },
+    {
+      "category": "D41REC",
+      "year": 2018,
+      "amountEUR": 1325000000
+    },
+    {
+      "category": "D41REC",
+      "year": 2019,
+      "amountEUR": 1223200000
+    },
+    {
+      "category": "D41REC",
+      "year": 2020,
+      "amountEUR": 1198400000
+    },
+    {
+      "category": "D41REC",
+      "year": 2021,
+      "amountEUR": 1254500000
+    },
+    {
+      "category": "D41REC",
+      "year": 2022,
+      "amountEUR": 1476500000
+    },
+    {
+      "category": "D41REC",
+      "year": 2023,
+      "amountEUR": 2880500000
+    },
+    {
+      "category": "D41REC",
+      "year": 2024,
+      "amountEUR": 3439700000
+    },
+    {
+      "category": "D41REC",
+      "year": 2025,
+      "amountEUR": 3071500000,
+      "statusCode": "p"
+    },
+    {
+      "category": "D42_TO_D45REC",
+      "year": 1995,
+      "amountEUR": 1306500000
+    },
+    {
+      "category": "D42_TO_D45REC",
+      "year": 1996,
+      "amountEUR": 1646500000
+    },
+    {
+      "category": "D42_TO_D45REC",
+      "year": 1997,
+      "amountEUR": 1524600000
+    },
+    {
+      "category": "D42_TO_D45REC",
+      "year": 1998,
+      "amountEUR": 1521500000
+    },
+    {
+      "category": "D42_TO_D45REC",
+      "year": 1999,
+      "amountEUR": 1276300000
+    },
+    {
+      "category": "D42_TO_D45REC",
+      "year": 2000,
+      "amountEUR": 1726600000
+    },
+    {
+      "category": "D42_TO_D45REC",
+      "year": 2001,
+      "amountEUR": 1972300000
+    },
+    {
+      "category": "D42_TO_D45REC",
+      "year": 2002,
+      "amountEUR": 1783000000
+    },
+    {
+      "category": "D42_TO_D45REC",
+      "year": 2003,
+      "amountEUR": 1625600000
+    },
+    {
+      "category": "D42_TO_D45REC",
+      "year": 2004,
+      "amountEUR": 1171100000
+    },
+    {
+      "category": "D42_TO_D45REC",
+      "year": 2005,
+      "amountEUR": 1476800000
+    },
+    {
+      "category": "D42_TO_D45REC",
+      "year": 2006,
+      "amountEUR": 1635400000
+    },
+    {
+      "category": "D42_TO_D45REC",
+      "year": 2007,
+      "amountEUR": 1729800000
+    },
+    {
+      "category": "D42_TO_D45REC",
+      "year": 2008,
+      "amountEUR": 2012600000
+    },
+    {
+      "category": "D42_TO_D45REC",
+      "year": 2009,
+      "amountEUR": 1720200000,
+      "statusCode": "b"
+    },
+    {
+      "category": "D42_TO_D45REC",
+      "year": 2010,
+      "amountEUR": 2480600000
+    },
+    {
+      "category": "D42_TO_D45REC",
+      "year": 2011,
+      "amountEUR": 3190100000
+    },
+    {
+      "category": "D42_TO_D45REC",
+      "year": 2012,
+      "amountEUR": 3240100000
+    },
+    {
+      "category": "D42_TO_D45REC",
+      "year": 2013,
+      "amountEUR": 3571600000
+    },
+    {
+      "category": "D42_TO_D45REC",
+      "year": 2014,
+      "amountEUR": 2528000000
+    },
+    {
+      "category": "D42_TO_D45REC",
+      "year": 2015,
+      "amountEUR": 2204500000
+    },
+    {
+      "category": "D42_TO_D45REC",
+      "year": 2016,
+      "amountEUR": 2422000000
+    },
+    {
+      "category": "D42_TO_D45REC",
+      "year": 2017,
+      "amountEUR": 2654800000
+    },
+    {
+      "category": "D42_TO_D45REC",
+      "year": 2018,
+      "amountEUR": 2851900000
+    },
+    {
+      "category": "D42_TO_D45REC",
+      "year": 2019,
+      "amountEUR": 2664500000
+    },
+    {
+      "category": "D42_TO_D45REC",
+      "year": 2020,
+      "amountEUR": 1881900000
+    },
+    {
+      "category": "D42_TO_D45REC",
+      "year": 2021,
+      "amountEUR": 2257500000
+    },
+    {
+      "category": "D42_TO_D45REC",
+      "year": 2022,
+      "amountEUR": 2508300000
+    },
+    {
+      "category": "D42_TO_D45REC",
+      "year": 2023,
+      "amountEUR": 2535700000
+    },
+    {
+      "category": "D42_TO_D45REC",
+      "year": 2024,
+      "amountEUR": 2613400000
+    },
+    {
+      "category": "D42_TO_D45REC",
+      "year": 2025,
+      "amountEUR": 2772800000,
+      "statusCode": "p"
+    },
+    {
+      "category": "D42REC",
+      "year": 1995,
+      "amountEUR": 1162200000
+    },
+    {
+      "category": "D42REC",
+      "year": 1996,
+      "amountEUR": 1463700000
+    },
+    {
+      "category": "D42REC",
+      "year": 1997,
+      "amountEUR": 1346100000
+    },
+    {
+      "category": "D42REC",
+      "year": 1998,
+      "amountEUR": 1350800000
+    },
+    {
+      "category": "D42REC",
+      "year": 1999,
+      "amountEUR": 1097900000
+    },
+    {
+      "category": "D42REC",
+      "year": 2000,
+      "amountEUR": 1570600000
+    },
+    {
+      "category": "D42REC",
+      "year": 2001,
+      "amountEUR": 1781400000
+    },
+    {
+      "category": "D42REC",
+      "year": 2002,
+      "amountEUR": 1563200000
+    },
+    {
+      "category": "D42REC",
+      "year": 2003,
+      "amountEUR": 1403000000
+    },
+    {
+      "category": "D42REC",
+      "year": 2004,
+      "amountEUR": 922700000
+    },
+    {
+      "category": "D42REC",
+      "year": 2005,
+      "amountEUR": 1216700000
+    },
+    {
+      "category": "D42REC",
+      "year": 2006,
+      "amountEUR": 1364000000
+    },
+    {
+      "category": "D42REC",
+      "year": 2007,
+      "amountEUR": 1446400000
+    },
+    {
+      "category": "D42REC",
+      "year": 2008,
+      "amountEUR": 1722300000
+    },
+    {
+      "category": "D42REC",
+      "year": 2009,
+      "amountEUR": 1430900000,
+      "statusCode": "b"
+    },
+    {
+      "category": "D42REC",
+      "year": 2010,
+      "amountEUR": 2089000000
+    },
+    {
+      "category": "D42REC",
+      "year": 2011,
+      "amountEUR": 2819100000
+    },
+    {
+      "category": "D42REC",
+      "year": 2012,
+      "amountEUR": 2853400000
+    },
+    {
+      "category": "D42REC",
+      "year": 2013,
+      "amountEUR": 3173400000
+    },
+    {
+      "category": "D42REC",
+      "year": 2014,
+      "amountEUR": 2126500000
+    },
+    {
+      "category": "D42REC",
+      "year": 2015,
+      "amountEUR": 1763400000
+    },
+    {
+      "category": "D42REC",
+      "year": 2016,
+      "amountEUR": 1922700000
+    },
+    {
+      "category": "D42REC",
+      "year": 2017,
+      "amountEUR": 2174800000
+    },
+    {
+      "category": "D42REC",
+      "year": 2018,
+      "amountEUR": 2367700000
+    },
+    {
+      "category": "D42REC",
+      "year": 2019,
+      "amountEUR": 2195000000
+    },
+    {
+      "category": "D42REC",
+      "year": 2020,
+      "amountEUR": 1402500000
+    },
+    {
+      "category": "D42REC",
+      "year": 2021,
+      "amountEUR": 1772500000
+    },
+    {
+      "category": "D42REC",
+      "year": 2022,
+      "amountEUR": 1944700000
+    },
+    {
+      "category": "D42REC",
+      "year": 2023,
+      "amountEUR": 1904100000
+    },
+    {
+      "category": "D42REC",
+      "year": 2024,
+      "amountEUR": 1991500000
+    },
+    {
+      "category": "D42REC",
+      "year": 2025,
+      "amountEUR": 2153000000,
+      "statusCode": "p"
+    },
+    {
+      "category": "D43REC",
+      "year": 1995,
+      "amountEUR": 0
+    },
+    {
+      "category": "D43REC",
+      "year": 1996,
+      "amountEUR": 0
+    },
+    {
+      "category": "D43REC",
+      "year": 1997,
+      "amountEUR": 0
+    },
+    {
+      "category": "D43REC",
+      "year": 1998,
+      "amountEUR": 0
+    },
+    {
+      "category": "D43REC",
+      "year": 1999,
+      "amountEUR": 0
+    },
+    {
+      "category": "D43REC",
+      "year": 2000,
+      "amountEUR": 0
+    },
+    {
+      "category": "D43REC",
+      "year": 2001,
+      "amountEUR": 0
+    },
+    {
+      "category": "D43REC",
+      "year": 2002,
+      "amountEUR": 0
+    },
+    {
+      "category": "D43REC",
+      "year": 2003,
+      "amountEUR": 0
+    },
+    {
+      "category": "D43REC",
+      "year": 2004,
+      "amountEUR": 0
+    },
+    {
+      "category": "D43REC",
+      "year": 2005,
+      "amountEUR": 0
+    },
+    {
+      "category": "D43REC",
+      "year": 2006,
+      "amountEUR": 0
+    },
+    {
+      "category": "D43REC",
+      "year": 2007,
+      "amountEUR": 0
+    },
+    {
+      "category": "D43REC",
+      "year": 2008,
+      "amountEUR": 0
+    },
+    {
+      "category": "D43REC",
+      "year": 2009,
+      "amountEUR": 0,
+      "statusCode": "b"
+    },
+    {
+      "category": "D43REC",
+      "year": 2010,
+      "amountEUR": 0
+    },
+    {
+      "category": "D43REC",
+      "year": 2011,
+      "amountEUR": 0
+    },
+    {
+      "category": "D43REC",
+      "year": 2012,
+      "amountEUR": 0
+    },
+    {
+      "category": "D43REC",
+      "year": 2013,
+      "amountEUR": 0
+    },
+    {
+      "category": "D43REC",
+      "year": 2014,
+      "amountEUR": 0
+    },
+    {
+      "category": "D43REC",
+      "year": 2015,
+      "amountEUR": 0
+    },
+    {
+      "category": "D43REC",
+      "year": 2016,
+      "amountEUR": 0
+    },
+    {
+      "category": "D43REC",
+      "year": 2017,
+      "amountEUR": 0
+    },
+    {
+      "category": "D43REC",
+      "year": 2018,
+      "amountEUR": 0
+    },
+    {
+      "category": "D43REC",
+      "year": 2019,
+      "amountEUR": 0
+    },
+    {
+      "category": "D43REC",
+      "year": 2020,
+      "amountEUR": 0
+    },
+    {
+      "category": "D43REC",
+      "year": 2021,
+      "amountEUR": 0
+    },
+    {
+      "category": "D43REC",
+      "year": 2022,
+      "amountEUR": 0
+    },
+    {
+      "category": "D43REC",
+      "year": 2023,
+      "amountEUR": 0
+    },
+    {
+      "category": "D43REC",
+      "year": 2024,
+      "amountEUR": 0
+    },
+    {
+      "category": "D43REC",
+      "year": 2025,
+      "amountEUR": 0,
+      "statusCode": "p"
+    },
+    {
+      "category": "D44REC",
+      "year": 1995,
+      "amountEUR": 14600000
+    },
+    {
+      "category": "D44REC",
+      "year": 1996,
+      "amountEUR": 15800000
+    },
+    {
+      "category": "D44REC",
+      "year": 1997,
+      "amountEUR": 12900000
+    },
+    {
+      "category": "D44REC",
+      "year": 1998,
+      "amountEUR": 14400000
+    },
+    {
+      "category": "D44REC",
+      "year": 1999,
+      "amountEUR": 13500000
+    },
+    {
+      "category": "D44REC",
+      "year": 2000,
+      "amountEUR": 12200000
+    },
+    {
+      "category": "D44REC",
+      "year": 2001,
+      "amountEUR": 13700000
+    },
+    {
+      "category": "D44REC",
+      "year": 2002,
+      "amountEUR": 14800000
+    },
+    {
+      "category": "D44REC",
+      "year": 2003,
+      "amountEUR": 14000000
+    },
+    {
+      "category": "D44REC",
+      "year": 2004,
+      "amountEUR": 14200000
+    },
+    {
+      "category": "D44REC",
+      "year": 2005,
+      "amountEUR": 12700000
+    },
+    {
+      "category": "D44REC",
+      "year": 2006,
+      "amountEUR": 13400000
+    },
+    {
+      "category": "D44REC",
+      "year": 2007,
+      "amountEUR": 17500000
+    },
+    {
+      "category": "D44REC",
+      "year": 2008,
+      "amountEUR": 21900000
+    },
+    {
+      "category": "D44REC",
+      "year": 2009,
+      "amountEUR": 17900000,
+      "statusCode": "b"
+    },
+    {
+      "category": "D44REC",
+      "year": 2010,
+      "amountEUR": 24200000
+    },
+    {
+      "category": "D44REC",
+      "year": 2011,
+      "amountEUR": 20200000
+    },
+    {
+      "category": "D44REC",
+      "year": 2012,
+      "amountEUR": 20600000
+    },
+    {
+      "category": "D44REC",
+      "year": 2013,
+      "amountEUR": 17700000
+    },
+    {
+      "category": "D44REC",
+      "year": 2014,
+      "amountEUR": 17600000
+    },
+    {
+      "category": "D44REC",
+      "year": 2015,
+      "amountEUR": 16200000
+    },
+    {
+      "category": "D44REC",
+      "year": 2016,
+      "amountEUR": 15900000
+    },
+    {
+      "category": "D44REC",
+      "year": 2017,
+      "amountEUR": 14500000
+    },
+    {
+      "category": "D44REC",
+      "year": 2018,
+      "amountEUR": 16000000
+    },
+    {
+      "category": "D44REC",
+      "year": 2019,
+      "amountEUR": 13300000
+    },
+    {
+      "category": "D44REC",
+      "year": 2020,
+      "amountEUR": 11200000
+    },
+    {
+      "category": "D44REC",
+      "year": 2021,
+      "amountEUR": 11400000
+    },
+    {
+      "category": "D44REC",
+      "year": 2022,
+      "amountEUR": 12400000
+    },
+    {
+      "category": "D44REC",
+      "year": 2023,
+      "amountEUR": 10500000
+    },
+    {
+      "category": "D44REC",
+      "year": 2024,
+      "amountEUR": 12100000
+    },
+    {
+      "category": "D44REC",
+      "year": 2025,
+      "amountEUR": 9900000,
+      "statusCode": "p"
+    },
+    {
+      "category": "D45REC",
+      "year": 1995,
+      "amountEUR": 129600000
+    },
+    {
+      "category": "D45REC",
+      "year": 1996,
+      "amountEUR": 167000000
+    },
+    {
+      "category": "D45REC",
+      "year": 1997,
+      "amountEUR": 165500000
+    },
+    {
+      "category": "D45REC",
+      "year": 1998,
+      "amountEUR": 156300000
+    },
+    {
+      "category": "D45REC",
+      "year": 1999,
+      "amountEUR": 164900000
+    },
+    {
+      "category": "D45REC",
+      "year": 2000,
+      "amountEUR": 143800000
+    },
+    {
+      "category": "D45REC",
+      "year": 2001,
+      "amountEUR": 177200000
+    },
+    {
+      "category": "D45REC",
+      "year": 2002,
+      "amountEUR": 205000000
+    },
+    {
+      "category": "D45REC",
+      "year": 2003,
+      "amountEUR": 208600000
+    },
+    {
+      "category": "D45REC",
+      "year": 2004,
+      "amountEUR": 234200000
+    },
+    {
+      "category": "D45REC",
+      "year": 2005,
+      "amountEUR": 247400000
+    },
+    {
+      "category": "D45REC",
+      "year": 2006,
+      "amountEUR": 258000000
+    },
+    {
+      "category": "D45REC",
+      "year": 2007,
+      "amountEUR": 265899999.99999997
+    },
+    {
+      "category": "D45REC",
+      "year": 2008,
+      "amountEUR": 268399999.99999997
+    },
+    {
+      "category": "D45REC",
+      "year": 2009,
+      "amountEUR": 271400000,
+      "statusCode": "b"
+    },
+    {
+      "category": "D45REC",
+      "year": 2010,
+      "amountEUR": 367400000
+    },
+    {
+      "category": "D45REC",
+      "year": 2011,
+      "amountEUR": 350800000
+    },
+    {
+      "category": "D45REC",
+      "year": 2012,
+      "amountEUR": 366100000
+    },
+    {
+      "category": "D45REC",
+      "year": 2013,
+      "amountEUR": 380500000
+    },
+    {
+      "category": "D45REC",
+      "year": 2014,
+      "amountEUR": 383900000
+    },
+    {
+      "category": "D45REC",
+      "year": 2015,
+      "amountEUR": 424900000
+    },
+    {
+      "category": "D45REC",
+      "year": 2016,
+      "amountEUR": 483400000
+    },
+    {
+      "category": "D45REC",
+      "year": 2017,
+      "amountEUR": 465500000
+    },
+    {
+      "category": "D45REC",
+      "year": 2018,
+      "amountEUR": 468200000
+    },
+    {
+      "category": "D45REC",
+      "year": 2019,
+      "amountEUR": 456200000
+    },
+    {
+      "category": "D45REC",
+      "year": 2020,
+      "amountEUR": 468200000
+    },
+    {
+      "category": "D45REC",
+      "year": 2021,
+      "amountEUR": 473600000
+    },
+    {
+      "category": "D45REC",
+      "year": 2022,
+      "amountEUR": 551200000
+    },
+    {
+      "category": "D45REC",
+      "year": 2023,
+      "amountEUR": 621100000
+    },
+    {
+      "category": "D45REC",
+      "year": 2024,
+      "amountEUR": 609800000
+    },
+    {
+      "category": "D45REC",
+      "year": 2025,
+      "amountEUR": 609900000,
+      "statusCode": "p"
+    },
+    {
+      "category": "D5REC",
+      "year": 1995,
+      "amountEUR": 35279600000
+    },
+    {
+      "category": "D5REC",
+      "year": 1996,
+      "amountEUR": 35343700000
+    },
+    {
+      "category": "D5REC",
+      "year": 1997,
+      "amountEUR": 36832000000
+    },
+    {
+      "category": "D5REC",
+      "year": 1998,
+      "amountEUR": 39386000000
+    },
+    {
+      "category": "D5REC",
+      "year": 1999,
+      "amountEUR": 40215200000
+    },
+    {
+      "category": "D5REC",
+      "year": 2000,
+      "amountEUR": 42875100000
+    },
+    {
+      "category": "D5REC",
+      "year": 2001,
+      "amountEUR": 44637700000
+    },
+    {
+      "category": "D5REC",
+      "year": 2002,
+      "amountEUR": 45967900000
+    },
+    {
+      "category": "D5REC",
+      "year": 2003,
+      "amountEUR": 45740100000
+    },
+    {
+      "category": "D5REC",
+      "year": 2004,
+      "amountEUR": 48361100000
+    },
+    {
+      "category": "D5REC",
+      "year": 2005,
+      "amountEUR": 50726900000
+    },
+    {
+      "category": "D5REC",
+      "year": 2006,
+      "amountEUR": 52713400000
+    },
+    {
+      "category": "D5REC",
+      "year": 2007,
+      "amountEUR": 54754000000
+    },
+    {
+      "category": "D5REC",
+      "year": 2008,
+      "amountEUR": 57182900000
+    },
+    {
+      "category": "D5REC",
+      "year": 2009,
+      "amountEUR": 52212300000,
+      "statusCode": "b"
+    },
+    {
+      "category": "D5REC",
+      "year": 2010,
+      "amountEUR": 55753100000
+    },
+    {
+      "category": "D5REC",
+      "year": 2011,
+      "amountEUR": 59776400000
+    },
+    {
+      "category": "D5REC",
+      "year": 2012,
+      "amountEUR": 62583400000
+    },
+    {
+      "category": "D5REC",
+      "year": 2013,
+      "amountEUR": 65705399999.99999
+    },
+    {
+      "category": "D5REC",
+      "year": 2014,
+      "amountEUR": 67205500000
+    },
+    {
+      "category": "D5REC",
+      "year": 2015,
+      "amountEUR": 68040300000
+    },
+    {
+      "category": "D5REC",
+      "year": 2016,
+      "amountEUR": 68804900000
+    },
+    {
+      "category": "D5REC",
+      "year": 2017,
+      "amountEUR": 73949200000
+    },
+    {
+      "category": "D5REC",
+      "year": 2018,
+      "amountEUR": 77189700000
+    },
+    {
+      "category": "D5REC",
+      "year": 2019,
+      "amountEUR": 74927500000
+    },
+    {
+      "category": "D5REC",
+      "year": 2020,
+      "amountEUR": 72221800000
+    },
+    {
+      "category": "D5REC",
+      "year": 2021,
+      "amountEUR": 79492400000
+    },
+    {
+      "category": "D5REC",
+      "year": 2022,
+      "amountEUR": 91332800000
+    },
+    {
+      "category": "D5REC",
+      "year": 2023,
+      "amountEUR": 96585000000
+    },
+    {
+      "category": "D5REC",
+      "year": 2024,
+      "amountEUR": 104740600000
+    },
+    {
+      "category": "D5REC",
+      "year": 2025,
+      "amountEUR": 105968800000,
+      "statusCode": "p"
+    },
+    {
+      "category": "D51A_C1REC",
+      "year": 1995,
+      "amountEUR": 28854400000
+    },
+    {
+      "category": "D51A_C1REC",
+      "year": 1996,
+      "amountEUR": 28057500000
+    },
+    {
+      "category": "D51A_C1REC",
+      "year": 1997,
+      "amountEUR": 28981600000
+    },
+    {
+      "category": "D51A_C1REC",
+      "year": 1998,
+      "amountEUR": 30051300000
+    },
+    {
+      "category": "D51A_C1REC",
+      "year": 1999,
+      "amountEUR": 30658900000
+    },
+    {
+      "category": "D51A_C1REC",
+      "year": 2000,
+      "amountEUR": 32898900000
+    },
+    {
+      "category": "D51A_C1REC",
+      "year": 2001,
+      "amountEUR": 34549500000
+    },
+    {
+      "category": "D51A_C1REC",
+      "year": 2002,
+      "amountEUR": 35423400000
+    },
+    {
+      "category": "D51A_C1REC",
+      "year": 2003,
+      "amountEUR": 35417900000
+    },
+    {
+      "category": "D51A_C1REC",
+      "year": 2004,
+      "amountEUR": 36949200000
+    },
+    {
+      "category": "D51A_C1REC",
+      "year": 2005,
+      "amountEUR": 38458400000
+    },
+    {
+      "category": "D51A_C1REC",
+      "year": 2006,
+      "amountEUR": 38779400000
+    },
+    {
+      "category": "D51A_C1REC",
+      "year": 2007,
+      "amountEUR": 40324400000
+    },
+    {
+      "category": "D51A_C1REC",
+      "year": 2008,
+      "amountEUR": 42999800000
+    },
+    {
+      "category": "D51A_C1REC",
+      "year": 2009,
+      "amountEUR": 41501500000,
+      "statusCode": "b"
+    },
+    {
+      "category": "D51A_C1REC",
+      "year": 2010,
+      "amountEUR": 43822100000
+    },
+    {
+      "category": "D51A_C1REC",
+      "year": 2011,
+      "amountEUR": 46367800000
+    },
+    {
+      "category": "D51A_C1REC",
+      "year": 2012,
+      "amountEUR": 48164400000
+    },
+    {
+      "category": "D51A_C1REC",
+      "year": 2013,
+      "amountEUR": 50767600000
+    },
+    {
+      "category": "D51A_C1REC",
+      "year": 2014,
+      "amountEUR": 51752500000
+    },
+    {
+      "category": "D51A_C1REC",
+      "year": 2015,
+      "amountEUR": 51493900000
+    },
+    {
+      "category": "D51A_C1REC",
+      "year": 2016,
+      "amountEUR": 51064200000
+    },
+    {
+      "category": "D51A_C1REC",
+      "year": 2017,
+      "amountEUR": 52860100000
+    },
+    {
+      "category": "D51A_C1REC",
+      "year": 2018,
+      "amountEUR": 54131000000
+    },
+    {
+      "category": "D51A_C1REC",
+      "year": 2019,
+      "amountEUR": 53857600000
+    },
+    {
+      "category": "D51A_C1REC",
+      "year": 2020,
+      "amountEUR": 54002700000
+    },
+    {
+      "category": "D51A_C1REC",
+      "year": 2021,
+      "amountEUR": 56806400000
+    },
+    {
+      "category": "D51A_C1REC",
+      "year": 2022,
+      "amountEUR": 65901300000
+    },
+    {
+      "category": "D51A_C1REC",
+      "year": 2023,
+      "amountEUR": 69524900000
+    },
+    {
+      "category": "D51A_C1REC",
+      "year": 2024,
+      "amountEUR": 73712300000
+    },
+    {
+      "category": "D51A_C1REC",
+      "year": 2025,
+      "amountEUR": 75672700000,
+      "statusCode": "p"
+    },
+    {
+      "category": "D51B_C2REC",
+      "year": 1995,
+      "amountEUR": 5092700000
+    },
+    {
+      "category": "D51B_C2REC",
+      "year": 1996,
+      "amountEUR": 5753400000
+    },
+    {
+      "category": "D51B_C2REC",
+      "year": 1997,
+      "amountEUR": 6208300000
+    },
+    {
+      "category": "D51B_C2REC",
+      "year": 1998,
+      "amountEUR": 7679500000
+    },
+    {
+      "category": "D51B_C2REC",
+      "year": 1999,
+      "amountEUR": 7670000000
+    },
+    {
+      "category": "D51B_C2REC",
+      "year": 2000,
+      "amountEUR": 8065400000
+    },
+    {
+      "category": "D51B_C2REC",
+      "year": 2001,
+      "amountEUR": 8123500000
+    },
+    {
+      "category": "D51B_C2REC",
+      "year": 2002,
+      "amountEUR": 8140400000
+    },
+    {
+      "category": "D51B_C2REC",
+      "year": 2003,
+      "amountEUR": 7908600000
+    },
+    {
+      "category": "D51B_C2REC",
+      "year": 2004,
+      "amountEUR": 8985900000
+    },
+    {
+      "category": "D51B_C2REC",
+      "year": 2005,
+      "amountEUR": 9810900000
+    },
+    {
+      "category": "D51B_C2REC",
+      "year": 2006,
+      "amountEUR": 11361000000
+    },
+    {
+      "category": "D51B_C2REC",
+      "year": 2007,
+      "amountEUR": 11748700000
+    },
+    {
+      "category": "D51B_C2REC",
+      "year": 2008,
+      "amountEUR": 11590000000
+    },
+    {
+      "category": "D51B_C2REC",
+      "year": 2009,
+      "amountEUR": 8107600000,
+      "statusCode": "b"
+    },
+    {
+      "category": "D51B_C2REC",
+      "year": 2010,
+      "amountEUR": 9248600000
+    },
+    {
+      "category": "D51B_C2REC",
+      "year": 2011,
+      "amountEUR": 10670000000
+    },
+    {
+      "category": "D51B_C2REC",
+      "year": 2012,
+      "amountEUR": 11623700000
+    },
+    {
+      "category": "D51B_C2REC",
+      "year": 2013,
+      "amountEUR": 12192000000
+    },
+    {
+      "category": "D51B_C2REC",
+      "year": 2014,
+      "amountEUR": 12582500000
+    },
+    {
+      "category": "D51B_C2REC",
+      "year": 2015,
+      "amountEUR": 13643800000
+    },
+    {
+      "category": "D51B_C2REC",
+      "year": 2016,
+      "amountEUR": 14636900000
+    },
+    {
+      "category": "D51B_C2REC",
+      "year": 2017,
+      "amountEUR": 18094700000
+    },
+    {
+      "category": "D51B_C2REC",
+      "year": 2018,
+      "amountEUR": 19788500000
+    },
+    {
+      "category": "D51B_C2REC",
+      "year": 2019,
+      "amountEUR": 17728000000
+    },
+    {
+      "category": "D51B_C2REC",
+      "year": 2020,
+      "amountEUR": 15001200000
+    },
+    {
+      "category": "D51B_C2REC",
+      "year": 2021,
+      "amountEUR": 19019100000
+    },
+    {
+      "category": "D51B_C2REC",
+      "year": 2022,
+      "amountEUR": 21681500000
+    },
+    {
+      "category": "D51B_C2REC",
+      "year": 2023,
+      "amountEUR": 23264100000
+    },
+    {
+      "category": "D51B_C2REC",
+      "year": 2024,
+      "amountEUR": 27026800000
+    },
+    {
+      "category": "D51B_C2REC",
+      "year": 2025,
+      "amountEUR": 26298400000,
+      "statusCode": "p"
+    },
+    {
+      "category": "D51REC",
+      "year": 1995,
+      "amountEUR": 34338000000
+    },
+    {
+      "category": "D51REC",
+      "year": 1996,
+      "amountEUR": 34189400000
+    },
+    {
+      "category": "D51REC",
+      "year": 1997,
+      "amountEUR": 35586300000
+    },
+    {
+      "category": "D51REC",
+      "year": 1998,
+      "amountEUR": 38153400000
+    },
+    {
+      "category": "D51REC",
+      "year": 1999,
+      "amountEUR": 38845700000
+    },
+    {
+      "category": "D51REC",
+      "year": 2000,
+      "amountEUR": 41603600000
+    },
+    {
+      "category": "D51REC",
+      "year": 2001,
+      "amountEUR": 43317300000
+    },
+    {
+      "category": "D51REC",
+      "year": 2002,
+      "amountEUR": 44300800000
+    },
+    {
+      "category": "D51REC",
+      "year": 2003,
+      "amountEUR": 44110300000
+    },
+    {
+      "category": "D51REC",
+      "year": 2004,
+      "amountEUR": 46669100000
+    },
+    {
+      "category": "D51REC",
+      "year": 2005,
+      "amountEUR": 48994500000
+    },
+    {
+      "category": "D51REC",
+      "year": 2006,
+      "amountEUR": 50863100000
+    },
+    {
+      "category": "D51REC",
+      "year": 2007,
+      "amountEUR": 52931800000
+    },
+    {
+      "category": "D51REC",
+      "year": 2008,
+      "amountEUR": 55344200000
+    },
+    {
+      "category": "D51REC",
+      "year": 2009,
+      "amountEUR": 50420000000,
+      "statusCode": "b"
+    },
+    {
+      "category": "D51REC",
+      "year": 2010,
+      "amountEUR": 53901500000
+    },
+    {
+      "category": "D51REC",
+      "year": 2011,
+      "amountEUR": 57842100000
+    },
+    {
+      "category": "D51REC",
+      "year": 2012,
+      "amountEUR": 60641600000
+    },
+    {
+      "category": "D51REC",
+      "year": 2013,
+      "amountEUR": 63838500000
+    },
+    {
+      "category": "D51REC",
+      "year": 2014,
+      "amountEUR": 65347500000
+    },
+    {
+      "category": "D51REC",
+      "year": 2015,
+      "amountEUR": 66108300000
+    },
+    {
+      "category": "D51REC",
+      "year": 2016,
+      "amountEUR": 66755000000
+    },
+    {
+      "category": "D51REC",
+      "year": 2017,
+      "amountEUR": 71979100000
+    },
+    {
+      "category": "D51REC",
+      "year": 2018,
+      "amountEUR": 75048500000
+    },
+    {
+      "category": "D51REC",
+      "year": 2019,
+      "amountEUR": 72773000000
+    },
+    {
+      "category": "D51REC",
+      "year": 2020,
+      "amountEUR": 70277300000
+    },
+    {
+      "category": "D51REC",
+      "year": 2021,
+      "amountEUR": 77127700000
+    },
+    {
+      "category": "D51REC",
+      "year": 2022,
+      "amountEUR": 88867000000
+    },
+    {
+      "category": "D51REC",
+      "year": 2023,
+      "amountEUR": 94031300000
+    },
+    {
+      "category": "D51REC",
+      "year": 2024,
+      "amountEUR": 101965700000
+    },
+    {
+      "category": "D51REC",
+      "year": 2025,
+      "amountEUR": 103205800000,
+      "statusCode": "p"
+    },
+    {
+      "category": "D59REC",
+      "year": 1995,
+      "amountEUR": 941600000
+    },
+    {
+      "category": "D59REC",
+      "year": 1996,
+      "amountEUR": 1154300000
+    },
+    {
+      "category": "D59REC",
+      "year": 1997,
+      "amountEUR": 1245700000
+    },
+    {
+      "category": "D59REC",
+      "year": 1998,
+      "amountEUR": 1232600000
+    },
+    {
+      "category": "D59REC",
+      "year": 1999,
+      "amountEUR": 1369500000
+    },
+    {
+      "category": "D59REC",
+      "year": 2000,
+      "amountEUR": 1271500000
+    },
+    {
+      "category": "D59REC",
+      "year": 2001,
+      "amountEUR": 1320400000
+    },
+    {
+      "category": "D59REC",
+      "year": 2002,
+      "amountEUR": 1667100000
+    },
+    {
+      "category": "D59REC",
+      "year": 2003,
+      "amountEUR": 1629800000
+    },
+    {
+      "category": "D59REC",
+      "year": 2004,
+      "amountEUR": 1692000000
+    },
+    {
+      "category": "D59REC",
+      "year": 2005,
+      "amountEUR": 1732400000
+    },
+    {
+      "category": "D59REC",
+      "year": 2006,
+      "amountEUR": 1850300000
+    },
+    {
+      "category": "D59REC",
+      "year": 2007,
+      "amountEUR": 1822200000
+    },
+    {
+      "category": "D59REC",
+      "year": 2008,
+      "amountEUR": 1838700000
+    },
+    {
+      "category": "D59REC",
+      "year": 2009,
+      "amountEUR": 1792300000,
+      "statusCode": "b"
+    },
+    {
+      "category": "D59REC",
+      "year": 2010,
+      "amountEUR": 1851600000
+    },
+    {
+      "category": "D59REC",
+      "year": 2011,
+      "amountEUR": 1934300000
+    },
+    {
+      "category": "D59REC",
+      "year": 2012,
+      "amountEUR": 1941800000
+    },
+    {
+      "category": "D59REC",
+      "year": 2013,
+      "amountEUR": 1866900000
+    },
+    {
+      "category": "D59REC",
+      "year": 2014,
+      "amountEUR": 1858000000
+    },
+    {
+      "category": "D59REC",
+      "year": 2015,
+      "amountEUR": 1932000000
+    },
+    {
+      "category": "D59REC",
+      "year": 2016,
+      "amountEUR": 2049900000
+    },
+    {
+      "category": "D59REC",
+      "year": 2017,
+      "amountEUR": 1970100000
+    },
+    {
+      "category": "D59REC",
+      "year": 2018,
+      "amountEUR": 2141199999.9999998
+    },
+    {
+      "category": "D59REC",
+      "year": 2019,
+      "amountEUR": 2154500000
+    },
+    {
+      "category": "D59REC",
+      "year": 2020,
+      "amountEUR": 1944500000
+    },
+    {
+      "category": "D59REC",
+      "year": 2021,
+      "amountEUR": 2364700000
+    },
+    {
+      "category": "D59REC",
+      "year": 2022,
+      "amountEUR": 2465800000
+    },
+    {
+      "category": "D59REC",
+      "year": 2023,
+      "amountEUR": 2553700000
+    },
+    {
+      "category": "D59REC",
+      "year": 2024,
+      "amountEUR": 2774900000
+    },
+    {
+      "category": "D59REC",
+      "year": 2025,
+      "amountEUR": 2763000000,
+      "statusCode": "p"
+    },
+    {
+      "category": "D61REC",
+      "year": 1995,
+      "amountEUR": 35526900000
+    },
+    {
+      "category": "D61REC",
+      "year": 1996,
+      "amountEUR": 35652500000
+    },
+    {
+      "category": "D61REC",
+      "year": 1997,
+      "amountEUR": 35984600000
+    },
+    {
+      "category": "D61REC",
+      "year": 1998,
+      "amountEUR": 37216500000
+    },
+    {
+      "category": "D61REC",
+      "year": 1999,
+      "amountEUR": 38876900000
+    },
+    {
+      "category": "D61REC",
+      "year": 2000,
+      "amountEUR": 40086000000
+    },
+    {
+      "category": "D61REC",
+      "year": 2001,
+      "amountEUR": 41925000000
+    },
+    {
+      "category": "D61REC",
+      "year": 2002,
+      "amountEUR": 44136400000
+    },
+    {
+      "category": "D61REC",
+      "year": 2003,
+      "amountEUR": 45037100000
+    },
+    {
+      "category": "D61REC",
+      "year": 2004,
+      "amountEUR": 46521000000
+    },
+    {
+      "category": "D61REC",
+      "year": 2005,
+      "amountEUR": 47826900000
+    },
+    {
+      "category": "D61REC",
+      "year": 2006,
+      "amountEUR": 50029700000
+    },
+    {
+      "category": "D61REC",
+      "year": 2007,
+      "amountEUR": 53122600000
+    },
+    {
+      "category": "D61REC",
+      "year": 2008,
+      "amountEUR": 56169400000
+    },
+    {
+      "category": "D61REC",
+      "year": 2009,
+      "amountEUR": 57574600000,
+      "statusCode": "b"
+    },
+    {
+      "category": "D61REC",
+      "year": 2010,
+      "amountEUR": 58920200000
+    },
+    {
+      "category": "D61REC",
+      "year": 2011,
+      "amountEUR": 61911800000
+    },
+    {
+      "category": "D61REC",
+      "year": 2012,
+      "amountEUR": 64488200000
+    },
+    {
+      "category": "D61REC",
+      "year": 2013,
+      "amountEUR": 66143200000
+    },
+    {
+      "category": "D61REC",
+      "year": 2014,
+      "amountEUR": 66892500000
+    },
+    {
+      "category": "D61REC",
+      "year": 2015,
+      "amountEUR": 68119500000
+    },
+    {
+      "category": "D61REC",
+      "year": 2016,
+      "amountEUR": 67725399999.99999
+    },
+    {
+      "category": "D61REC",
+      "year": 2017,
+      "amountEUR": 69774000000
+    },
+    {
+      "category": "D61REC",
+      "year": 2018,
+      "amountEUR": 71356500000
+    },
+    {
+      "category": "D61REC",
+      "year": 2019,
+      "amountEUR": 73674300000
+    },
+    {
+      "category": "D61REC",
+      "year": 2020,
+      "amountEUR": 73100700000
+    },
+    {
+      "category": "D61REC",
+      "year": 2021,
+      "amountEUR": 76662700000
+    },
+    {
+      "category": "D61REC",
+      "year": 2022,
+      "amountEUR": 83522300000
+    },
+    {
+      "category": "D61REC",
+      "year": 2023,
+      "amountEUR": 90440200000
+    },
+    {
+      "category": "D61REC",
+      "year": 2024,
+      "amountEUR": 94416000000
+    },
+    {
+      "category": "D61REC",
+      "year": 2025,
+      "amountEUR": 97512500000,
+      "statusCode": "p"
+    },
+    {
+      "category": "D611REC",
+      "year": 1995,
+      "amountEUR": 18807400000
+    },
+    {
+      "category": "D611REC",
+      "year": 1996,
+      "amountEUR": 18844000000
+    },
+    {
+      "category": "D611REC",
+      "year": 1997,
+      "amountEUR": 19170000000
+    },
+    {
+      "category": "D611REC",
+      "year": 1998,
+      "amountEUR": 19808200000
+    },
+    {
+      "category": "D611REC",
+      "year": 1999,
+      "amountEUR": 20790000000
+    },
+    {
+      "category": "D611REC",
+      "year": 2000,
+      "amountEUR": 21026800000
+    },
+    {
+      "category": "D611REC",
+      "year": 2001,
+      "amountEUR": 21846000000
+    },
+    {
+      "category": "D611REC",
+      "year": 2002,
+      "amountEUR": 23137900000
+    },
+    {
+      "category": "D611REC",
+      "year": 2003,
+      "amountEUR": 23708600000
+    },
+    {
+      "category": "D611REC",
+      "year": 2004,
+      "amountEUR": 24414200000
+    },
+    {
+      "category": "D611REC",
+      "year": 2005,
+      "amountEUR": 25251400000
+    },
+    {
+      "category": "D611REC",
+      "year": 2006,
+      "amountEUR": 26446900000
+    },
+    {
+      "category": "D611REC",
+      "year": 2007,
+      "amountEUR": 28215900000
+    },
+    {
+      "category": "D611REC",
+      "year": 2008,
+      "amountEUR": 29803000000
+    },
+    {
+      "category": "D611REC",
+      "year": 2009,
+      "amountEUR": 30354800000,
+      "statusCode": "b"
+    },
+    {
+      "category": "D611REC",
+      "year": 2010,
+      "amountEUR": 31041200000
+    },
+    {
+      "category": "D611REC",
+      "year": 2011,
+      "amountEUR": 32720600000
+    },
+    {
+      "category": "D611REC",
+      "year": 2012,
+      "amountEUR": 34116000000
+    },
+    {
+      "category": "D611REC",
+      "year": 2013,
+      "amountEUR": 34914500000
+    },
+    {
+      "category": "D611REC",
+      "year": 2014,
+      "amountEUR": 35324100000
+    },
+    {
+      "category": "D611REC",
+      "year": 2015,
+      "amountEUR": 36239600000
+    },
+    {
+      "category": "D611REC",
+      "year": 2016,
+      "amountEUR": 35196800000
+    },
+    {
+      "category": "D611REC",
+      "year": 2017,
+      "amountEUR": 36119400000
+    },
+    {
+      "category": "D611REC",
+      "year": 2018,
+      "amountEUR": 36585100000
+    },
+    {
+      "category": "D611REC",
+      "year": 2019,
+      "amountEUR": 37902100000
+    },
+    {
+      "category": "D611REC",
+      "year": 2020,
+      "amountEUR": 37351600000
+    },
+    {
+      "category": "D611REC",
+      "year": 2021,
+      "amountEUR": 39411700000
+    },
+    {
+      "category": "D611REC",
+      "year": 2022,
+      "amountEUR": 42967400000
+    },
+    {
+      "category": "D611REC",
+      "year": 2023,
+      "amountEUR": 46200400000
+    },
+    {
+      "category": "D611REC",
+      "year": 2024,
+      "amountEUR": 48566700000
+    },
+    {
+      "category": "D611REC",
+      "year": 2025,
+      "amountEUR": 50182500000,
+      "statusCode": "p"
+    },
+    {
+      "category": "D613REC",
+      "year": 1995,
+      "amountEUR": 12366300000
+    },
+    {
+      "category": "D613REC",
+      "year": 1996,
+      "amountEUR": 12319800000
+    },
+    {
+      "category": "D613REC",
+      "year": 1997,
+      "amountEUR": 12241200000
+    },
+    {
+      "category": "D613REC",
+      "year": 1998,
+      "amountEUR": 12642800000
+    },
+    {
+      "category": "D613REC",
+      "year": 1999,
+      "amountEUR": 13154200000
+    },
+    {
+      "category": "D613REC",
+      "year": 2000,
+      "amountEUR": 13892300000
+    },
+    {
+      "category": "D613REC",
+      "year": 2001,
+      "amountEUR": 14624300000
+    },
+    {
+      "category": "D613REC",
+      "year": 2002,
+      "amountEUR": 15163800000
+    },
+    {
+      "category": "D613REC",
+      "year": 2003,
+      "amountEUR": 15404800000
+    },
+    {
+      "category": "D613REC",
+      "year": 2004,
+      "amountEUR": 15967900000
+    },
+    {
+      "category": "D613REC",
+      "year": 2005,
+      "amountEUR": 16295200000
+    },
+    {
+      "category": "D613REC",
+      "year": 2006,
+      "amountEUR": 16793500000
+    },
+    {
+      "category": "D613REC",
+      "year": 2007,
+      "amountEUR": 17767500000
+    },
+    {
+      "category": "D613REC",
+      "year": 2008,
+      "amountEUR": 18817800000
+    },
+    {
+      "category": "D613REC",
+      "year": 2009,
+      "amountEUR": 19278500000,
+      "statusCode": "b"
+    },
+    {
+      "category": "D613REC",
+      "year": 2010,
+      "amountEUR": 19695100000
+    },
+    {
+      "category": "D613REC",
+      "year": 2011,
+      "amountEUR": 20471200000
+    },
+    {
+      "category": "D613REC",
+      "year": 2012,
+      "amountEUR": 21238500000
+    },
+    {
+      "category": "D613REC",
+      "year": 2013,
+      "amountEUR": 21686600000
+    },
+    {
+      "category": "D613REC",
+      "year": 2014,
+      "amountEUR": 21980800000
+    },
+    {
+      "category": "D613REC",
+      "year": 2015,
+      "amountEUR": 22644400000
+    },
+    {
+      "category": "D613REC",
+      "year": 2016,
+      "amountEUR": 22998600000
+    },
+    {
+      "category": "D613REC",
+      "year": 2017,
+      "amountEUR": 23738200000
+    },
+    {
+      "category": "D613REC",
+      "year": 2018,
+      "amountEUR": 24602900000
+    },
+    {
+      "category": "D613REC",
+      "year": 2019,
+      "amountEUR": 25382900000
+    },
+    {
+      "category": "D613REC",
+      "year": 2020,
+      "amountEUR": 25022200000
+    },
+    {
+      "category": "D613REC",
+      "year": 2021,
+      "amountEUR": 26250500000
+    },
+    {
+      "category": "D613REC",
+      "year": 2022,
+      "amountEUR": 28454500000
+    },
+    {
+      "category": "D613REC",
+      "year": 2023,
+      "amountEUR": 31157500000
+    },
+    {
+      "category": "D613REC",
+      "year": 2024,
+      "amountEUR": 32190600000
+    },
+    {
+      "category": "D613REC",
+      "year": 2025,
+      "amountEUR": 33014600000,
+      "statusCode": "p"
+    },
+    {
+      "category": "D7REC",
+      "year": 1995,
+      "amountEUR": 717400000
+    },
+    {
+      "category": "D7REC",
+      "year": 1996,
+      "amountEUR": 762200000
+    },
+    {
+      "category": "D7REC",
+      "year": 1997,
+      "amountEUR": 661300000
+    },
+    {
+      "category": "D7REC",
+      "year": 1998,
+      "amountEUR": 833000000
+    },
+    {
+      "category": "D7REC",
+      "year": 1999,
+      "amountEUR": 946800000
+    },
+    {
+      "category": "D7REC",
+      "year": 2000,
+      "amountEUR": 876000000
+    },
+    {
+      "category": "D7REC",
+      "year": 2001,
+      "amountEUR": 1042400000.0000001
+    },
+    {
+      "category": "D7REC",
+      "year": 2002,
+      "amountEUR": 1049300000
+    },
+    {
+      "category": "D7REC",
+      "year": 2003,
+      "amountEUR": 912200000
+    },
+    {
+      "category": "D7REC",
+      "year": 2004,
+      "amountEUR": 1258100000
+    },
+    {
+      "category": "D7REC",
+      "year": 2005,
+      "amountEUR": 1436100000
+    },
+    {
+      "category": "D7REC",
+      "year": 2006,
+      "amountEUR": 1480800000
+    },
+    {
+      "category": "D7REC",
+      "year": 2007,
+      "amountEUR": 1448400000
+    },
+    {
+      "category": "D7REC",
+      "year": 2008,
+      "amountEUR": 1725400000
+    },
+    {
+      "category": "D7REC",
+      "year": 2009,
+      "amountEUR": 2128100000,
+      "statusCode": "b"
+    },
+    {
+      "category": "D7REC",
+      "year": 2010,
+      "amountEUR": 2612800000
+    },
+    {
+      "category": "D7REC",
+      "year": 2011,
+      "amountEUR": 2781700000
+    },
+    {
+      "category": "D7REC",
+      "year": 2012,
+      "amountEUR": 3153300000
+    },
+    {
+      "category": "D7REC",
+      "year": 2013,
+      "amountEUR": 2800300000
+    },
+    {
+      "category": "D7REC",
+      "year": 2014,
+      "amountEUR": 2850400000
+    },
+    {
+      "category": "D7REC",
+      "year": 2015,
+      "amountEUR": 2679600000
+    },
+    {
+      "category": "D7REC",
+      "year": 2016,
+      "amountEUR": 2550600000
+    },
+    {
+      "category": "D7REC",
+      "year": 2017,
+      "amountEUR": 2660300000
+    },
+    {
+      "category": "D7REC",
+      "year": 2018,
+      "amountEUR": 2918900000
+    },
+    {
+      "category": "D7REC",
+      "year": 2019,
+      "amountEUR": 3283200000
+    },
+    {
+      "category": "D7REC",
+      "year": 2020,
+      "amountEUR": 3181600000
+    },
+    {
+      "category": "D7REC",
+      "year": 2021,
+      "amountEUR": 3598800000
+    },
+    {
+      "category": "D7REC",
+      "year": 2022,
+      "amountEUR": 4222500000
+    },
+    {
+      "category": "D7REC",
+      "year": 2023,
+      "amountEUR": 4493400000
+    },
+    {
+      "category": "D7REC",
+      "year": 2024,
+      "amountEUR": 5014300000
+    },
+    {
+      "category": "D7REC",
+      "year": 2025,
+      "amountEUR": 4887500000,
+      "statusCode": "p"
+    },
+    {
+      "category": "D71REC",
+      "year": 1995,
+      "amountEUR": 0
+    },
+    {
+      "category": "D71REC",
+      "year": 1996,
+      "amountEUR": 0
+    },
+    {
+      "category": "D71REC",
+      "year": 1997,
+      "amountEUR": 0
+    },
+    {
+      "category": "D71REC",
+      "year": 1998,
+      "amountEUR": 0
+    },
+    {
+      "category": "D71REC",
+      "year": 1999,
+      "amountEUR": 0
+    },
+    {
+      "category": "D71REC",
+      "year": 2000,
+      "amountEUR": 0
+    },
+    {
+      "category": "D71REC",
+      "year": 2001,
+      "amountEUR": 0
+    },
+    {
+      "category": "D71REC",
+      "year": 2002,
+      "amountEUR": 0
+    },
+    {
+      "category": "D71REC",
+      "year": 2003,
+      "amountEUR": 0
+    },
+    {
+      "category": "D71REC",
+      "year": 2004,
+      "amountEUR": 0
+    },
+    {
+      "category": "D71REC",
+      "year": 2005,
+      "amountEUR": 0
+    },
+    {
+      "category": "D71REC",
+      "year": 2006,
+      "amountEUR": 0
+    },
+    {
+      "category": "D71REC",
+      "year": 2007,
+      "amountEUR": 0
+    },
+    {
+      "category": "D71REC",
+      "year": 2008,
+      "amountEUR": 0
+    },
+    {
+      "category": "D71REC",
+      "year": 2009,
+      "amountEUR": 0,
+      "statusCode": "b"
+    },
+    {
+      "category": "D71REC",
+      "year": 2010,
+      "amountEUR": 0
+    },
+    {
+      "category": "D71REC",
+      "year": 2011,
+      "amountEUR": 0
+    },
+    {
+      "category": "D71REC",
+      "year": 2012,
+      "amountEUR": 0
+    },
+    {
+      "category": "D71REC",
+      "year": 2013,
+      "amountEUR": 0
+    },
+    {
+      "category": "D71REC",
+      "year": 2014,
+      "amountEUR": 0
+    },
+    {
+      "category": "D71REC",
+      "year": 2015,
+      "amountEUR": 0
+    },
+    {
+      "category": "D71REC",
+      "year": 2016,
+      "amountEUR": 0
+    },
+    {
+      "category": "D71REC",
+      "year": 2017,
+      "amountEUR": 0
+    },
+    {
+      "category": "D71REC",
+      "year": 2018,
+      "amountEUR": 0
+    },
+    {
+      "category": "D71REC",
+      "year": 2019,
+      "amountEUR": 0
+    },
+    {
+      "category": "D71REC",
+      "year": 2020,
+      "amountEUR": 0
+    },
+    {
+      "category": "D71REC",
+      "year": 2021,
+      "amountEUR": 0
+    },
+    {
+      "category": "D71REC",
+      "year": 2022,
+      "amountEUR": 0
+    },
+    {
+      "category": "D71REC",
+      "year": 2023,
+      "amountEUR": 0
+    },
+    {
+      "category": "D71REC",
+      "year": 2024,
+      "amountEUR": 0
+    },
+    {
+      "category": "D71REC",
+      "year": 2025,
+      "amountEUR": 0,
+      "statusCode": "p"
+    },
+    {
+      "category": "D72REC",
+      "year": 1995,
+      "amountEUR": 81900000
+    },
+    {
+      "category": "D72REC",
+      "year": 1996,
+      "amountEUR": 84200000
+    },
+    {
+      "category": "D72REC",
+      "year": 1997,
+      "amountEUR": 75100000
+    },
+    {
+      "category": "D72REC",
+      "year": 1998,
+      "amountEUR": 77200000
+    },
+    {
+      "category": "D72REC",
+      "year": 1999,
+      "amountEUR": 83800000
+    },
+    {
+      "category": "D72REC",
+      "year": 2000,
+      "amountEUR": 81300000
+    },
+    {
+      "category": "D72REC",
+      "year": 2001,
+      "amountEUR": 85500000
+    },
+    {
+      "category": "D72REC",
+      "year": 2002,
+      "amountEUR": 92500000
+    },
+    {
+      "category": "D72REC",
+      "year": 2003,
+      "amountEUR": 75200000
+    },
+    {
+      "category": "D72REC",
+      "year": 2004,
+      "amountEUR": 80700000
+    },
+    {
+      "category": "D72REC",
+      "year": 2005,
+      "amountEUR": 87200000
+    },
+    {
+      "category": "D72REC",
+      "year": 2006,
+      "amountEUR": 86400000
+    },
+    {
+      "category": "D72REC",
+      "year": 2007,
+      "amountEUR": 100500000
+    },
+    {
+      "category": "D72REC",
+      "year": 2008,
+      "amountEUR": 106600000
+    },
+    {
+      "category": "D72REC",
+      "year": 2009,
+      "amountEUR": 121300000,
+      "statusCode": "b"
+    },
+    {
+      "category": "D72REC",
+      "year": 2010,
+      "amountEUR": 142800000
+    },
+    {
+      "category": "D72REC",
+      "year": 2011,
+      "amountEUR": 126100000
+    },
+    {
+      "category": "D72REC",
+      "year": 2012,
+      "amountEUR": 115200000
+    },
+    {
+      "category": "D72REC",
+      "year": 2013,
+      "amountEUR": 111300000
+    },
+    {
+      "category": "D72REC",
+      "year": 2014,
+      "amountEUR": 129300000.00000001
+    },
+    {
+      "category": "D72REC",
+      "year": 2015,
+      "amountEUR": 115100000
+    },
+    {
+      "category": "D72REC",
+      "year": 2016,
+      "amountEUR": 117500000
+    },
+    {
+      "category": "D72REC",
+      "year": 2017,
+      "amountEUR": 113400000
+    },
+    {
+      "category": "D72REC",
+      "year": 2018,
+      "amountEUR": 125800000
+    },
+    {
+      "category": "D72REC",
+      "year": 2019,
+      "amountEUR": 130300000.00000001
+    },
+    {
+      "category": "D72REC",
+      "year": 2020,
+      "amountEUR": 117600000
+    },
+    {
+      "category": "D72REC",
+      "year": 2021,
+      "amountEUR": 112700000
+    },
+    {
+      "category": "D72REC",
+      "year": 2022,
+      "amountEUR": 127400000
+    },
+    {
+      "category": "D72REC",
+      "year": 2023,
+      "amountEUR": 119100000
+    },
+    {
+      "category": "D72REC",
+      "year": 2024,
+      "amountEUR": 133699999.99999999
+    },
+    {
+      "category": "D72REC",
+      "year": 2025,
+      "amountEUR": 125600000,
+      "statusCode": "p"
+    },
+    {
+      "category": "D74REC",
+      "year": 1995,
+      "amountEUR": 173200000
+    },
+    {
+      "category": "D74REC",
+      "year": 1996,
+      "amountEUR": 136300000
+    },
+    {
+      "category": "D74REC",
+      "year": 1997,
+      "amountEUR": 102200000
+    },
+    {
+      "category": "D74REC",
+      "year": 1998,
+      "amountEUR": 240100000
+    },
+    {
+      "category": "D74REC",
+      "year": 1999,
+      "amountEUR": 279500000
+    },
+    {
+      "category": "D74REC",
+      "year": 2000,
+      "amountEUR": 187900000
+    },
+    {
+      "category": "D74REC",
+      "year": 2001,
+      "amountEUR": 262100000.00000003
+    },
+    {
+      "category": "D74REC",
+      "year": 2002,
+      "amountEUR": 250500000
+    },
+    {
+      "category": "D74REC",
+      "year": 2003,
+      "amountEUR": 121600000
+    },
+    {
+      "category": "D74REC",
+      "year": 2004,
+      "amountEUR": 161200000
+    },
+    {
+      "category": "D74REC",
+      "year": 2005,
+      "amountEUR": 226500000
+    },
+    {
+      "category": "D74REC",
+      "year": 2006,
+      "amountEUR": 263300000
+    },
+    {
+      "category": "D74REC",
+      "year": 2007,
+      "amountEUR": 178400000
+    },
+    {
+      "category": "D74REC",
+      "year": 2008,
+      "amountEUR": 191800000
+    },
+    {
+      "category": "D74REC",
+      "year": 2009,
+      "amountEUR": 150000000,
+      "statusCode": "b"
+    },
+    {
+      "category": "D74REC",
+      "year": 2010,
+      "amountEUR": 267100000.00000003
+    },
+    {
+      "category": "D74REC",
+      "year": 2011,
+      "amountEUR": 283700000
+    },
+    {
+      "category": "D74REC",
+      "year": 2012,
+      "amountEUR": 419800000
+    },
+    {
+      "category": "D74REC",
+      "year": 2013,
+      "amountEUR": 421100000
+    },
+    {
+      "category": "D74REC",
+      "year": 2014,
+      "amountEUR": 378000000
+    },
+    {
+      "category": "D74REC",
+      "year": 2015,
+      "amountEUR": 426700000
+    },
+    {
+      "category": "D74REC",
+      "year": 2016,
+      "amountEUR": 441900000
+    },
+    {
+      "category": "D74REC",
+      "year": 2017,
+      "amountEUR": 470100000
+    },
+    {
+      "category": "D74REC",
+      "year": 2018,
+      "amountEUR": 549100000
+    },
+    {
+      "category": "D74REC",
+      "year": 2019,
+      "amountEUR": 614800000
+    },
+    {
+      "category": "D74REC",
+      "year": 2020,
+      "amountEUR": 620000000
+    },
+    {
+      "category": "D74REC",
+      "year": 2021,
+      "amountEUR": 731900000
+    },
+    {
+      "category": "D74REC",
+      "year": 2022,
+      "amountEUR": 978300000
+    },
+    {
+      "category": "D74REC",
+      "year": 2023,
+      "amountEUR": 1028099999.9999999
+    },
+    {
+      "category": "D74REC",
+      "year": 2024,
+      "amountEUR": 1417600000
+    },
+    {
+      "category": "D74REC",
+      "year": 2025,
+      "amountEUR": 1333900000,
+      "statusCode": "p"
+    },
+    {
+      "category": "D75REC",
+      "year": 1995,
+      "amountEUR": 462300000
+    },
+    {
+      "category": "D75REC",
+      "year": 1996,
+      "amountEUR": 541700000
+    },
+    {
+      "category": "D75REC",
+      "year": 1997,
+      "amountEUR": 484000000
+    },
+    {
+      "category": "D75REC",
+      "year": 1998,
+      "amountEUR": 515700000.00000006
+    },
+    {
+      "category": "D75REC",
+      "year": 1999,
+      "amountEUR": 583500000
+    },
+    {
+      "category": "D75REC",
+      "year": 2000,
+      "amountEUR": 606800000
+    },
+    {
+      "category": "D75REC",
+      "year": 2001,
+      "amountEUR": 694800000
+    },
+    {
+      "category": "D75REC",
+      "year": 2002,
+      "amountEUR": 706300000
+    },
+    {
+      "category": "D75REC",
+      "year": 2003,
+      "amountEUR": 715400000
+    },
+    {
+      "category": "D75REC",
+      "year": 2004,
+      "amountEUR": 1016200000
+    },
+    {
+      "category": "D75REC",
+      "year": 2005,
+      "amountEUR": 1122400000
+    },
+    {
+      "category": "D75REC",
+      "year": 2006,
+      "amountEUR": 1131100000
+    },
+    {
+      "category": "D75REC",
+      "year": 2007,
+      "amountEUR": 1169500000
+    },
+    {
+      "category": "D75REC",
+      "year": 2008,
+      "amountEUR": 1427000000
+    },
+    {
+      "category": "D75REC",
+      "year": 2009,
+      "amountEUR": 1856800000,
+      "statusCode": "b"
+    },
+    {
+      "category": "D75REC",
+      "year": 2010,
+      "amountEUR": 2202900000
+    },
+    {
+      "category": "D75REC",
+      "year": 2011,
+      "amountEUR": 2371900000
+    },
+    {
+      "category": "D75REC",
+      "year": 2012,
+      "amountEUR": 2618300000
+    },
+    {
+      "category": "D75REC",
+      "year": 2013,
+      "amountEUR": 2267900000
+    },
+    {
+      "category": "D75REC",
+      "year": 2014,
+      "amountEUR": 2343100000
+    },
+    {
+      "category": "D75REC",
+      "year": 2015,
+      "amountEUR": 2137800000.0000002
+    },
+    {
+      "category": "D75REC",
+      "year": 2016,
+      "amountEUR": 1991200000
+    },
+    {
+      "category": "D75REC",
+      "year": 2017,
+      "amountEUR": 2076800000.0000002
+    },
+    {
+      "category": "D75REC",
+      "year": 2018,
+      "amountEUR": 2244000000
+    },
+    {
+      "category": "D75REC",
+      "year": 2019,
+      "amountEUR": 2538100000
+    },
+    {
+      "category": "D75REC",
+      "year": 2020,
+      "amountEUR": 2444000000
+    },
+    {
+      "category": "D75REC",
+      "year": 2021,
+      "amountEUR": 2754200000
+    },
+    {
+      "category": "D75REC",
+      "year": 2022,
+      "amountEUR": 3116800000
+    },
+    {
+      "category": "D75REC",
+      "year": 2023,
+      "amountEUR": 3346200000
+    },
+    {
+      "category": "D75REC",
+      "year": 2024,
+      "amountEUR": 3463000000
+    },
+    {
+      "category": "D75REC",
+      "year": 2025,
+      "amountEUR": 3428000000,
+      "statusCode": "p"
+    },
+    {
+      "category": "D9REC",
+      "year": 1995,
+      "amountEUR": 582700000
+    },
+    {
+      "category": "D9REC",
+      "year": 1996,
+      "amountEUR": 748800000
+    },
+    {
+      "category": "D9REC",
+      "year": 1997,
+      "amountEUR": 975000000
+    },
+    {
+      "category": "D9REC",
+      "year": 1998,
+      "amountEUR": 760000000
+    },
+    {
+      "category": "D9REC",
+      "year": 1999,
+      "amountEUR": 1267500000
+    },
+    {
+      "category": "D9REC",
+      "year": 2000,
+      "amountEUR": 1039300000
+    },
+    {
+      "category": "D9REC",
+      "year": 2001,
+      "amountEUR": 832400000
+    },
+    {
+      "category": "D9REC",
+      "year": 2002,
+      "amountEUR": 909000000
+    },
+    {
+      "category": "D9REC",
+      "year": 2003,
+      "amountEUR": 827000000
+    },
+    {
+      "category": "D9REC",
+      "year": 2004,
+      "amountEUR": 1794600000
+    },
+    {
+      "category": "D9REC",
+      "year": 2005,
+      "amountEUR": 1795400000
+    },
+    {
+      "category": "D9REC",
+      "year": 2006,
+      "amountEUR": 2001100000
+    },
+    {
+      "category": "D9REC",
+      "year": 2007,
+      "amountEUR": 1990200000
+    },
+    {
+      "category": "D9REC",
+      "year": 2008,
+      "amountEUR": 1765000000
+    },
+    {
+      "category": "D9REC",
+      "year": 2009,
+      "amountEUR": 1428800000,
+      "statusCode": "b"
+    },
+    {
+      "category": "D9REC",
+      "year": 2010,
+      "amountEUR": 2211700000
+    },
+    {
+      "category": "D9REC",
+      "year": 2011,
+      "amountEUR": 2290300000
+    },
+    {
+      "category": "D9REC",
+      "year": 2012,
+      "amountEUR": 3020700000
+    },
+    {
+      "category": "D9REC",
+      "year": 2013,
+      "amountEUR": 3768900000
+    },
+    {
+      "category": "D9REC",
+      "year": 2014,
+      "amountEUR": 3670400000
+    },
+    {
+      "category": "D9REC",
+      "year": 2015,
+      "amountEUR": 3299700000
+    },
+    {
+      "category": "D9REC",
+      "year": 2016,
+      "amountEUR": 3358000000
+    },
+    {
+      "category": "D9REC",
+      "year": 2017,
+      "amountEUR": 3438400000
+    },
+    {
+      "category": "D9REC",
+      "year": 2018,
+      "amountEUR": 3461000000
+    },
+    {
+      "category": "D9REC",
+      "year": 2019,
+      "amountEUR": 3080800000
+    },
+    {
+      "category": "D9REC",
+      "year": 2020,
+      "amountEUR": 2960900000
+    },
+    {
+      "category": "D9REC",
+      "year": 2021,
+      "amountEUR": 4321600000
+    },
+    {
+      "category": "D9REC",
+      "year": 2022,
+      "amountEUR": 4490900000
+    },
+    {
+      "category": "D9REC",
+      "year": 2023,
+      "amountEUR": 4239700000
+    },
+    {
+      "category": "D9REC",
+      "year": 2024,
+      "amountEUR": 4189800000
+    },
+    {
+      "category": "D9REC",
+      "year": 2025,
+      "amountEUR": 4470100000,
+      "statusCode": "p"
+    },
+    {
+      "category": "D91REC",
+      "year": 1995,
+      "amountEUR": 796500000
+    },
+    {
+      "category": "D91REC",
+      "year": 1996,
+      "amountEUR": 852300000
+    },
+    {
+      "category": "D91REC",
+      "year": 1997,
+      "amountEUR": 812100000
+    },
+    {
+      "category": "D91REC",
+      "year": 1998,
+      "amountEUR": 949600000
+    },
+    {
+      "category": "D91REC",
+      "year": 1999,
+      "amountEUR": 1022200000
+    },
+    {
+      "category": "D91REC",
+      "year": 2000,
+      "amountEUR": 1174800000
+    },
+    {
+      "category": "D91REC",
+      "year": 2001,
+      "amountEUR": 1206200000
+    },
+    {
+      "category": "D91REC",
+      "year": 2002,
+      "amountEUR": 1255900000
+    },
+    {
+      "category": "D91REC",
+      "year": 2003,
+      "amountEUR": 1390400000
+    },
+    {
+      "category": "D91REC",
+      "year": 2004,
+      "amountEUR": 2176600000
+    },
+    {
+      "category": "D91REC",
+      "year": 2005,
+      "amountEUR": 1872800000
+    },
+    {
+      "category": "D91REC",
+      "year": 2006,
+      "amountEUR": 2153300000
+    },
+    {
+      "category": "D91REC",
+      "year": 2007,
+      "amountEUR": 2215700000
+    },
+    {
+      "category": "D91REC",
+      "year": 2008,
+      "amountEUR": 2370100000
+    },
+    {
+      "category": "D91REC",
+      "year": 2009,
+      "amountEUR": 2234700000,
+      "statusCode": "b"
+    },
+    {
+      "category": "D91REC",
+      "year": 2010,
+      "amountEUR": 2596300000
+    },
+    {
+      "category": "D91REC",
+      "year": 2011,
+      "amountEUR": 2771700000
+    },
+    {
+      "category": "D91REC",
+      "year": 2012,
+      "amountEUR": 3318000000
+    },
+    {
+      "category": "D91REC",
+      "year": 2013,
+      "amountEUR": 3973000000
+    },
+    {
+      "category": "D91REC",
+      "year": 2014,
+      "amountEUR": 3898200000
+    },
+    {
+      "category": "D91REC",
+      "year": 2015,
+      "amountEUR": 3638800000
+    },
+    {
+      "category": "D91REC",
+      "year": 2016,
+      "amountEUR": 3346500000
+    },
+    {
+      "category": "D91REC",
+      "year": 2017,
+      "amountEUR": 3616500000
+    },
+    {
+      "category": "D91REC",
+      "year": 2018,
+      "amountEUR": 3772000000
+    },
+    {
+      "category": "D91REC",
+      "year": 2019,
+      "amountEUR": 3391100000
+    },
+    {
+      "category": "D91REC",
+      "year": 2020,
+      "amountEUR": 3287600000
+    },
+    {
+      "category": "D91REC",
+      "year": 2021,
+      "amountEUR": 4079000000
+    },
+    {
+      "category": "D91REC",
+      "year": 2022,
+      "amountEUR": 3902300000
+    },
+    {
+      "category": "D91REC",
+      "year": 2023,
+      "amountEUR": 3958600000
+    },
+    {
+      "category": "D91REC",
+      "year": 2024,
+      "amountEUR": 4257700000
+    },
+    {
+      "category": "D91REC",
+      "year": 2025,
+      "amountEUR": 4314100000,
+      "statusCode": "p"
+    },
+    {
+      "category": "D92_D99REC",
+      "year": 1995,
+      "amountEUR": -213800000
+    },
+    {
+      "category": "D92_D99REC",
+      "year": 1996,
+      "amountEUR": -103500000
+    },
+    {
+      "category": "D92_D99REC",
+      "year": 1997,
+      "amountEUR": 162900000
+    },
+    {
+      "category": "D92_D99REC",
+      "year": 1998,
+      "amountEUR": -189600000
+    },
+    {
+      "category": "D92_D99REC",
+      "year": 1999,
+      "amountEUR": 245300000
+    },
+    {
+      "category": "D92_D99REC",
+      "year": 2000,
+      "amountEUR": -135500000
+    },
+    {
+      "category": "D92_D99REC",
+      "year": 2001,
+      "amountEUR": -373800000
+    },
+    {
+      "category": "D92_D99REC",
+      "year": 2002,
+      "amountEUR": -346900000
+    },
+    {
+      "category": "D92_D99REC",
+      "year": 2003,
+      "amountEUR": -563400000
+    },
+    {
+      "category": "D92_D99REC",
+      "year": 2004,
+      "amountEUR": -382000000
+    },
+    {
+      "category": "D92_D99REC",
+      "year": 2005,
+      "amountEUR": -77400000
+    },
+    {
+      "category": "D92_D99REC",
+      "year": 2006,
+      "amountEUR": -152200000
+    },
+    {
+      "category": "D92_D99REC",
+      "year": 2007,
+      "amountEUR": -225500000
+    },
+    {
+      "category": "D92_D99REC",
+      "year": 2008,
+      "amountEUR": -605100000
+    },
+    {
+      "category": "D92_D99REC",
+      "year": 2009,
+      "amountEUR": -805900000,
+      "statusCode": "b"
+    },
+    {
+      "category": "D92_D99REC",
+      "year": 2010,
+      "amountEUR": -384600000
+    },
+    {
+      "category": "D92_D99REC",
+      "year": 2011,
+      "amountEUR": -481400000
+    },
+    {
+      "category": "D92_D99REC",
+      "year": 2012,
+      "amountEUR": -297300000
+    },
+    {
+      "category": "D92_D99REC",
+      "year": 2013,
+      "amountEUR": -204100000
+    },
+    {
+      "category": "D92_D99REC",
+      "year": 2014,
+      "amountEUR": -227800000
+    },
+    {
+      "category": "D92_D99REC",
+      "year": 2015,
+      "amountEUR": -339100000
+    },
+    {
+      "category": "D92_D99REC",
+      "year": 2016,
+      "amountEUR": 11500000
+    },
+    {
+      "category": "D92_D99REC",
+      "year": 2017,
+      "amountEUR": -178100000
+    },
+    {
+      "category": "D92_D99REC",
+      "year": 2018,
+      "amountEUR": -311000000
+    },
+    {
+      "category": "D92_D99REC",
+      "year": 2019,
+      "amountEUR": -310300000
+    },
+    {
+      "category": "D92_D99REC",
+      "year": 2020,
+      "amountEUR": -326700000
+    },
+    {
+      "category": "D92_D99REC",
+      "year": 2021,
+      "amountEUR": 242600000
+    },
+    {
+      "category": "D92_D99REC",
+      "year": 2022,
+      "amountEUR": 588600000
+    },
+    {
+      "category": "D92_D99REC",
+      "year": 2023,
+      "amountEUR": 281100000
+    },
+    {
+      "category": "D92_D99REC",
+      "year": 2024,
+      "amountEUR": -67900000
+    },
+    {
+      "category": "D92_D99REC",
+      "year": 2025,
+      "amountEUR": 156000000,
+      "statusCode": "p"
+    },
+    {
+      "category": "D92REC",
+      "year": 1995,
+      "amountEUR": 0
+    },
+    {
+      "category": "D92REC",
+      "year": 1996,
+      "amountEUR": 7900000
+    },
+    {
+      "category": "D92REC",
+      "year": 1997,
+      "amountEUR": 386600000
+    },
+    {
+      "category": "D92REC",
+      "year": 1998,
+      "amountEUR": 0
+    },
+    {
+      "category": "D92REC",
+      "year": 1999,
+      "amountEUR": 8000000
+    },
+    {
+      "category": "D92REC",
+      "year": 2000,
+      "amountEUR": 8000000
+    },
+    {
+      "category": "D92REC",
+      "year": 2001,
+      "amountEUR": 9700000
+    },
+    {
+      "category": "D92REC",
+      "year": 2002,
+      "amountEUR": 16500000
+    },
+    {
+      "category": "D92REC",
+      "year": 2003,
+      "amountEUR": 9500000
+    },
+    {
+      "category": "D92REC",
+      "year": 2004,
+      "amountEUR": 4000000
+    },
+    {
+      "category": "D92REC",
+      "year": 2005,
+      "amountEUR": 5000000
+    },
+    {
+      "category": "D92REC",
+      "year": 2006,
+      "amountEUR": 4000000
+    },
+    {
+      "category": "D92REC",
+      "year": 2007,
+      "amountEUR": 4000000
+    },
+    {
+      "category": "D92REC",
+      "year": 2008,
+      "amountEUR": 0
+    },
+    {
+      "category": "D92REC",
+      "year": 2009,
+      "amountEUR": 10000000,
+      "statusCode": "b"
+    },
+    {
+      "category": "D92REC",
+      "year": 2010,
+      "amountEUR": 49600000
+    },
+    {
+      "category": "D92REC",
+      "year": 2011,
+      "amountEUR": 22400000
+    },
+    {
+      "category": "D92REC",
+      "year": 2012,
+      "amountEUR": 25900000
+    },
+    {
+      "category": "D92REC",
+      "year": 2013,
+      "amountEUR": 30400000
+    },
+    {
+      "category": "D92REC",
+      "year": 2014,
+      "amountEUR": 57200000
+    },
+    {
+      "category": "D92REC",
+      "year": 2015,
+      "amountEUR": 25900000
+    },
+    {
+      "category": "D92REC",
+      "year": 2016,
+      "amountEUR": 55200000
+    },
+    {
+      "category": "D92REC",
+      "year": 2017,
+      "amountEUR": 59300000
+    },
+    {
+      "category": "D92REC",
+      "year": 2018,
+      "amountEUR": 62100000
+    },
+    {
+      "category": "D92REC",
+      "year": 2019,
+      "amountEUR": 91300000
+    },
+    {
+      "category": "D92REC",
+      "year": 2020,
+      "amountEUR": 76400000
+    },
+    {
+      "category": "D92REC",
+      "year": 2021,
+      "amountEUR": 343400000
+    },
+    {
+      "category": "D92REC",
+      "year": 2022,
+      "amountEUR": 644800000
+    },
+    {
+      "category": "D92REC",
+      "year": 2023,
+      "amountEUR": 572100000
+    },
+    {
+      "category": "D92REC",
+      "year": 2024,
+      "amountEUR": 329300000
+    },
+    {
+      "category": "D92REC",
+      "year": 2025,
+      "amountEUR": 538100000,
+      "statusCode": "p"
+    },
+    {
+      "category": "D99REC",
+      "year": 1995,
+      "amountEUR": -213800000
+    },
+    {
+      "category": "D99REC",
+      "year": 1996,
+      "amountEUR": -111400000
+    },
+    {
+      "category": "D99REC",
+      "year": 1997,
+      "amountEUR": -223700000
+    },
+    {
+      "category": "D99REC",
+      "year": 1998,
+      "amountEUR": -189600000
+    },
+    {
+      "category": "D99REC",
+      "year": 1999,
+      "amountEUR": 237300000
+    },
+    {
+      "category": "D99REC",
+      "year": 2000,
+      "amountEUR": -143500000
+    },
+    {
+      "category": "D99REC",
+      "year": 2001,
+      "amountEUR": -383500000
+    },
+    {
+      "category": "D99REC",
+      "year": 2002,
+      "amountEUR": -363400000
+    },
+    {
+      "category": "D99REC",
+      "year": 2003,
+      "amountEUR": -572900000
+    },
+    {
+      "category": "D99REC",
+      "year": 2004,
+      "amountEUR": -386000000
+    },
+    {
+      "category": "D99REC",
+      "year": 2005,
+      "amountEUR": -82400000
+    },
+    {
+      "category": "D99REC",
+      "year": 2006,
+      "amountEUR": -156200000
+    },
+    {
+      "category": "D99REC",
+      "year": 2007,
+      "amountEUR": -229500000
+    },
+    {
+      "category": "D99REC",
+      "year": 2008,
+      "amountEUR": -605100000
+    },
+    {
+      "category": "D99REC",
+      "year": 2009,
+      "amountEUR": -815900000,
+      "statusCode": "b"
+    },
+    {
+      "category": "D99REC",
+      "year": 2010,
+      "amountEUR": -434200000
+    },
+    {
+      "category": "D99REC",
+      "year": 2011,
+      "amountEUR": -503800000
+    },
+    {
+      "category": "D99REC",
+      "year": 2012,
+      "amountEUR": -323200000
+    },
+    {
+      "category": "D99REC",
+      "year": 2013,
+      "amountEUR": -234500000
+    },
+    {
+      "category": "D99REC",
+      "year": 2014,
+      "amountEUR": -285000000
+    },
+    {
+      "category": "D99REC",
+      "year": 2015,
+      "amountEUR": -365000000
+    },
+    {
+      "category": "D99REC",
+      "year": 2016,
+      "amountEUR": -43700000
+    },
+    {
+      "category": "D99REC",
+      "year": 2017,
+      "amountEUR": -237400000
+    },
+    {
+      "category": "D99REC",
+      "year": 2018,
+      "amountEUR": -373100000
+    },
+    {
+      "category": "D99REC",
+      "year": 2019,
+      "amountEUR": -401600000
+    },
+    {
+      "category": "D99REC",
+      "year": 2020,
+      "amountEUR": -403100000
+    },
+    {
+      "category": "D99REC",
+      "year": 2021,
+      "amountEUR": -100800000
+    },
+    {
+      "category": "D99REC",
+      "year": 2022,
+      "amountEUR": -56200000
+    },
+    {
+      "category": "D99REC",
+      "year": 2023,
+      "amountEUR": -291000000
+    },
+    {
+      "category": "D99REC",
+      "year": 2024,
+      "amountEUR": -397200000
+    },
+    {
+      "category": "D99REC",
+      "year": 2025,
+      "amountEUR": -382100000,
+      "statusCode": "p"
+    }
+  ]
+}

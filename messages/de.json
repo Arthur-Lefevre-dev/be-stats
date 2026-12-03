@@ -129,6 +129,29 @@
     "coverage": "Ursprüngliche Haushalte: 2021–2025. Angepasste Haushalte: 2021–2024. Andere Jahre oder Fassungen sind noch nicht validiert; 2019 und 2020 enthalten vorläufige Mittel.",
     "unavailable": "Diese Haushaltsfassung ist für das gewählte Jahr nicht integriert."
   },
+  "revenueBreakdown": {
+    "title": "Einnahmen nach Art",
+    "hint": "Kategorie auswählen, um verfügbare Details und Erläuterungen anzuzeigen.",
+    "back": "Zurück zur vorherigen Ebene",
+    "all": "Alle Einnahmen",
+    "category": "Einnahmenart",
+    "unavailable": "Für diese Auswahl und dieses Jahr wurden keine Details veröffentlicht.",
+    "missing": "Nicht veröffentlicht",
+    "method": "Einnahmen des belgischen Gesamtstaats nach ESVG 2010 in jeweiligen Preisen. Die Gliederung erfolgt nach Art, nicht nach COFOG-Funktion oder Verwendung. Manche Details decken nur einen Teil der übergeordneten Kategorie ab und dürfen nicht zu ihr addiert werden. Beträge können negativ sein; die Balken zeigen Absolutwerte.",
+    "explanation": "ESVG-/Eurostat-Code {code}: {label}. Definition und Abgrenzung stehen in den offiziellen Metadaten.",
+    "definitionSource": "Eurostat-Metadaten (auf Englisch)"
+  },
+  "revenueLabelsNl": {},
+  "revenueDescriptions": {
+    "P11_P12_P131": "Einnahmen aus Marktproduktion, Produktion für die eigene Endverwendung und Zahlungen für Nichtmarktproduktion.",
+    "D2REC": "Produktions- und Importabgaben, darunter Mehrwertsteuer und andere Gütersteuern.",
+    "D39REC": "Sonstige vom Staat empfangene Subventionen auf die Produktion.",
+    "D4REC": "Einkommen aus Vermögensbesitz, insbesondere Zinsen und ausgeschüttete Unternehmenseinkommen.",
+    "D5REC": "Laufende Steuern auf Einkommen und Vermögen von Haushalten und Unternehmen sowie sonstige laufende Steuern.",
+    "D61REC": "Empfangene Nettosozialbeiträge, darunter tatsächliche Beiträge von Arbeitgebern und privaten Haushalten.",
+    "D7REC": "Sonstige empfangene laufende Transfers, darunter Transfers und Versicherungsleistungen.",
+    "D9REC": "Empfangene Vermögenstransfers, darunter Vermögenssteuern und Investitionszuschüsse."
+  },
   "cofogDescriptions": {
     "GF01": "Allgemeine Verwaltung, auswärtige Angelegenheiten, Grundlagenforschung und Kosten der öffentlichen Schulden.",
     "GF02": "Militärische und zivile Verteidigung, ausländische Militärhilfe und Verteidigungsforschung.",

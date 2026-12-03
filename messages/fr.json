@@ -129,6 +129,29 @@
     "coverage": "Budgets initiaux : 2021–2025. Budgets ajustés : 2021–2024. Les autres années ou versions ne sont pas encore validées ; 2019 et 2020 comprennent des crédits provisoires.",
     "unavailable": "Cette version du budget n'est pas intégrée pour l'année sélectionnée."
   },
+  "revenueBreakdown": {
+    "title": "Recettes par nature",
+    "hint": "Cliquez sur une catégorie pour explorer les détails disponibles et comprendre les chiffres.",
+    "back": "Revenir au niveau précédent",
+    "all": "Toutes les recettes",
+    "category": "Nature de la recette",
+    "unavailable": "Aucun détail publié pour cette sélection et cette année.",
+    "missing": "Non publié",
+    "method": "Recettes des administrations publiques belges, en SEC 2010 et en euros courants. Les recettes sont classées par nature, pas par fonction COFOG ni par destination. Certains détails ne couvrent qu’une partie du total : ne les additionnez pas aux catégories parentes. Les montants négatifs sont possibles ; les barres représentent leur valeur absolue.",
+    "explanation": "Code SEC/Eurostat {code} : {label}. Consultez les métadonnées officielles pour la définition et le périmètre.",
+    "definitionSource": "Métadonnées Eurostat (en anglais)"
+  },
+  "revenueLabelsNl": {},
+  "revenueDescriptions": {
+    "P11_P12_P131": "Recettes liées aux ventes de production marchande, à la production pour usage final propre et aux paiements pour production non marchande.",
+    "D2REC": "Impôts liés à la production ou aux importations, dont la TVA et d’autres impôts sur les produits.",
+    "D39REC": "Autres subventions sur la production reçues par les administrations publiques.",
+    "D4REC": "Revenus provenant de la propriété d’actifs, notamment intérêts et revenus distribués des sociétés.",
+    "D5REC": "Impôts courants sur le revenu et le patrimoine des ménages et des sociétés, ainsi que d’autres impôts courants.",
+    "D61REC": "Cotisations sociales nettes reçues, notamment les cotisations effectives des employeurs et des ménages.",
+    "D7REC": "Autres transferts courants reçus, comprenant notamment des transferts et indemnités d’assurance.",
+    "D9REC": "Transferts en capital reçus, dont les impôts en capital et les aides à l’investissement."
+  },
   "cofogDescriptions": {
     "GF01": "Fonctionnement général des pouvoirs publics, relations extérieures, recherche fondamentale et charges liées à la dette publique.",
     "GF02": "Défense militaire et civile, aide militaire extérieure et recherche liée à la défense.",

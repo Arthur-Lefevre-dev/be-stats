@@ -26,6 +26,7 @@ import { parseWalstatCatalog } from "../src/data/walstat-catalog";
 import { createWalloniaMapData } from "../src/data/wallonia-map";
 import { fetchInflation } from "./inflation-source";
 import { fetchFederalBudget } from "./federal-budget-source";
+import { fetchRevenue } from "./revenue-source";
 
 const EUROSTAT_API =
   "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data";
@@ -415,7 +416,7 @@ async function updateData(): Promise<void> {
   const reportPath = resolve(outputDirectory, "data-update-report.json");
   await mkdir(outputDirectory, { recursive: true });
 
-  const [catalog, eurostatResults, localizedCofogResults, inflation, federalBudget] = await Promise.all([
+  const [catalog, eurostatResults, localizedCofogResults, inflation, federalBudget, revenue] = await Promise.all([
     capture("IWEPS catalogue", () => fetchText(WALSTAT_CATALOG)),
     Promise.all(
       eurostatRequests.map((request) =>
@@ -433,6 +434,7 @@ async function updateData(): Promise<void> {
     ),
     capture("Eurostat annual HICP", () => fetchInflation(generatedAt)),
     capture("BOSA federal budget", () => fetchFederalBudget(generatedAt)),
+    capture("Eurostat revenue breakdown", () => fetchRevenue(generatedAt)),
   ]);
 
   const walstatResults =
@@ -455,7 +457,8 @@ async function updateData(): Promise<void> {
     !englishCofogLabels ||
     !germanCofogLabels ||
     !inflation ||
-    !federalBudget
+    !federalBudget ||
+    !revenue
   ) {
     const report = dataUpdateReportSchema.parse({
       generatedAt,
@@ -553,6 +556,7 @@ async function updateData(): Promise<void> {
       records: walloniaMapData.observations.length,
     },
     { path: "public/data/inflation.json", records: inflation.indices.length },
+    { path: "public/data/revenue.json", records: revenue.observations.length },
     { path: "public/data/federal-budget.json", records: federalBudget.budgets.reduce((count, budget) => count + budget.programs.length, 0) },
   ];
 
@@ -560,6 +564,7 @@ async function updateData(): Promise<void> {
   await writeJsonAtomically(walloniaPath, walloniaDataset, generatedAt);
   await writeJsonAtomically(walloniaMapPath, walloniaMapData, generatedAt);
   await writeJsonAtomically(resolve(outputDirectory, "inflation.json"), inflation, generatedAt);
+  await writeJsonAtomically(resolve(outputDirectory, "revenue.json"), revenue, generatedAt);
   await writeJsonAtomically(resolve(outputDirectory, "federal-budget.json"), federalBudget, generatedAt);
 
   const report = dataUpdateReportSchema.parse({

@@ -167,7 +167,7 @@ function countMissingCells(dataset: JsonStatDataset): number {
 export function normalizeEurostatMain(
   dataset: JsonStatDataset,
   sourceUrl: string,
-  expectedItem: "TR" | "TE" | "B9" | "GD",
+  expectedItem: string | readonly string[],
   flow: "expense" | "revenue" | "balance" | "debt",
 ): EurostatNormalizationResult {
   if (dataset.id.length !== dataset.size.length) {
@@ -198,11 +198,17 @@ export function normalizeEurostatMain(
       }),
     );
 
+    const item = codesByDimension.get("na_item");
+    const expectedItems = typeof expectedItem === "string" ? [expectedItem] : expectedItem;
+    if (!item || !expectedItems.includes(item)) {
+      throw new Error(`Unexpected Eurostat na_item code: ${item ?? "none"}.`);
+    }
+
     validateEurostatSlice(codesByDimension, {
       freq: "A",
       unit: "MIO_EUR",
       sector: "S13",
-      na_item: expectedItem,
+      na_item: item,
       geo: "BE",
     });
 
@@ -216,14 +222,14 @@ export function normalizeEurostatMain(
       throw new Error(`Invalid Eurostat time code "${timeCode ?? ""}".`);
     }
 
-    const label = categoryLabel(dataset, "na_item", expectedItem);
+    const label = categoryLabel(dataset, "na_item", item);
     const row = normalizedObservationSchema.parse({
       entityId: "BE",
       entityName: categoryLabel(dataset, "geo", "BE"),
       entityType: "country",
       year: Number(timeCode),
       flow,
-      category: expectedItem,
+      category: item,
       categoryLabel: label,
       amountEUR: value * 1_000_000,
       unit: "EUR",
